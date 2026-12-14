@@ -1,6 +1,24 @@
 title: PizzaBluFX
-description: "The missing tools for DaVinci Resolve - trusted by over 7,000 video editors"
+tagline: "The missing tools for DaVinci Resolve"
+description: "Plugins for DaVinci Resolve trusted by over 9,000 editors"
 domain: pizzablufx.com
+url: https://pizzablufx.com
+logo: /icon.svg
+
+social:
+  name: PizzaBluFX
+  links:
+   - https://www.youtube.com/@PizzaBlu
+   - https://www.youtube.com/channel/UCxOrC01PVvxYe_JzB9Q8nqQ
+   - https://bsky.app/profile/pizzablufx.com
+   - https://ko-fi.com/pizzablu
+   - https://github.com/PizzaBlu
+
+defaults:
+- scope:
+    path: ""
+  values:
+    image: /assets/banner.png
 
 breakpoints:
   mobile: "810px"
@@ -52,6 +70,7 @@ api:
 plugins:
   - jekyll-redirect-from
   - jekyll-sitemap
+  - jekyll-seo-tag
 
 exclude:
   - server.sh
