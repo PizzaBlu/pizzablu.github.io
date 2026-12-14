@@ -1,0 +1,9 @@
+@function shadows($count, $spacing, $col) {
+    $result: ();
+
+    @for $i from 1 through $count {
+        $result: append($result, $i * $spacing $i * $spacing $col, comma);
+    }
+
+    @return $result;
+}

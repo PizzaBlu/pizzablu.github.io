@@ -8,6 +8,18 @@ $background-color: hsl(
     $background-lightness
 );
 
+$background-shadow: hsl(
+    $background-hue,
+    $background-saturation - 2%,
+    $background-lightness - 4%,
+);
+
+$background-boost: hsl(
+    $background-hue,
+    $background-saturation + 12%,
+    $background-lightness + 6%,
+);
+
 $card-background: hsla(
     $background-hue,
     $background-saturation * 2,

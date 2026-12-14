@@ -29,9 +29,27 @@ bundles:
     <h3>About me</h3>
     <blockquote>
         <p>
-            I'm a Software Developer turned Video Editor. When I started using DaVinci Resolve I created my own set of tools that I felt were missing from it.
+            I'm a Software Developer turned Video Editor. When I started using DaVinci Resolve I created my own set of tools that I felt were missing from my workflows.
             Once my friends started using them they pressured me into selling my tools before I realized how much work it would be.
         </p>
+    </blockquote>
+
+</section>
+
+<section>
+    <h2>Recent Videos</h2>
+    <div class="youtube-card-row">
+        {% include youtube-card.html id="recent-left" %}
+        {% include youtube-card.html id="recent-right" %}
+    </div>
+</section>
+
+
+<section class="info">
+
+    <h3>Have an idea for a tool?</h3>
+    <blockquote>
+        <p>I develop Plugins, Fuses, Macros, and Scripts. I also offer Consulting, Design, and Video Editing services. Reach out via <a href="{{ site.links.discord }}">Discord</a> or email for pricing information or to request a product.</p>
     </blockquote>
 
     <h3>Need Help?</h3>
@@ -39,11 +57,6 @@ bundles:
         <p>
             Join the <a href="{{ site.links.discord }}">Discord Community</a> to ask your question or check out the <a href="{{ site.links.faq }}">Frequently Asked Questions</a> page.
         </p>
-    </blockquote>
-
-    <h3>Have an idea for a tool?</h3>
-    <blockquote>
-        <p>I develop Plugins, Fuses, Macros, and Scripts. I also offer Consulting, Design, and Video Editing services. Reach out via <a href="{{ site.links.discord }}">Discord</a> or email for pricing information or to request a product.</p>
     </blockquote>
 
 </section>
@@ -75,3 +88,12 @@ bundles:
 
     </ul>
 </section>
+
+<script type="module" defer>
+    import { YouTubeChannel } from "/js/youtube.js";
+
+    const c = new YouTubeChannel("{{ site.videos.key }}", "{{ site.videos.longform }}");
+    await c.getRecentVideos(3);
+    c.updateCard('recent-left', 0);
+    c.updateCard('recent-right', 1);
+</script>

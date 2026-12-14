@@ -67,6 +67,11 @@ links:
 api:
   portal: "https://pizzablufx.com/portal"
 
+videos:
+  key: "AIzaSyDE1-CdEQ0JIiEpIaaGs24LPPZ24qLJwMo"
+  longform: "PLXMqk5vvmopc"
+  channel: "UCxOrC01PVvxYe_JzB9Q8nqQ"
+
 plugins:
   - jekyll-redirect-from
   - jekyll-sitemap
