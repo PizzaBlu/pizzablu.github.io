@@ -288,6 +288,7 @@ DEPENDENCIES
   github-pages
   jekyll-redirect-from
   jekyll-seo-tag
+  jekyll-sitemap
   wdm (>= 0.1.0)
 
 CHECKSUMS

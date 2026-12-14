@@ -4,3 +4,4 @@ gem "github-pages", group: :jekyll_plugins
 gem 'wdm', '>= 0.1.0'
 gem "jekyll-redirect-from"
 gem "jekyll-seo-tag"
+gem "jekyll-sitemap"
