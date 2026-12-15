@@ -1,0 +1,107 @@
+.discord-banner-invite {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+
+    width: 100%;
+    background-color: $card-background;
+    border: 0.2em solid $background-shadow;
+    box-shadow: shadows(5, 0.1em, $background-shadow);
+    height: 6em;
+    border-radius: 1em;
+    padding: 0em 4em;
+    font-weight: 900;
+    transition: 0.1s ease-in-out;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    @media screen and (max-width: $breakpoint-mobile) {
+        flex-direction: column;
+        padding: 1em;
+        height: 12em;
+        justify-content: space-evenly;
+    }
+
+    div.discord-left {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1em;
+
+        img {
+            height: 3em;
+            background-color: $card-background-hover;
+            border-radius: 0.5em;
+            border: 1px solid $outline-color;
+        }
+
+        div.server-info {
+            display: flex;
+            flex-direction: column;
+
+            div.server-name {
+                font-size: 1.5em;
+            }
+
+            div.server-details {
+                font-size: 0.6em;
+                font-weight: 200;
+                color: $text-2;
+            }
+        }
+    }
+
+    a {
+        background-color: #006c37;
+        color: $text-color;
+        border-radius: 0.5em;
+        border: 1px solid $outline-color;
+        text-decoration: none;
+
+        display: flex;
+        width: 12em;
+        height: 2em;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+
+        box-shadow: shadows(2, 0em, #165042);
+        transition: 0.1s ease-in-out;
+        &:hover {
+            box-shadow: shadows(2, 0.05em, #144237);
+            transform: translate(-0.1em, -0.1em);
+        }
+
+        @media screen and (max-width: $breakpoint-mobile) {
+            width: 14em;
+        }
+    }
+
+    &:hover {
+        background-color: $card-background-hover;
+
+        a {
+            background-color: #009c51;
+        }
+    }
+
+    div.discord-bg {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+
+        background: hsl($background-hue, 32%, 20%);
+        opacity: 0.5;
+
+        -webkit-mask: url("/assets/discord_invite_bg.svg") right center / auto 100% no-repeat;
+        mask: url("/assets/discord_invite_bg.svg") right center / auto 100% no-repeat;
+
+        @media screen and (max-width: $breakpoint-mobile) {
+            display: none;
+        }
+    }
+}

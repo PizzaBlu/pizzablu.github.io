@@ -80,3 +80,4 @@ plugins:
 exclude:
   - server.sh
   - server.ps1
+  - /assets/source/*
