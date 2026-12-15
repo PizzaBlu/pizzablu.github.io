@@ -1,0 +1,29 @@
+# PizzaBluFX
+An online store that sells high quality plugins for DaVinci Resolve & Fusion Studio by Blackmagic Design.
+
+# About
+Focuses on Motion Designers and Video Editors looking for the fastest, easiest to use, and most reliable tools available for MacOS and Windows.
+
+## Store
+- [Home](https://pizzablufx.com/): General info and featured procucts
+- [All Products](https://pizzablufx.com/products/): Full list of all procucts
+- [Creem Customer Portal](https://www.creem.io/portal): Customer Portal for Creem.io Store (current)
+- [Legacy Ko-Fi Store](https://ko-fi.com/pizzablu/): Legacy Ko-Fi Storefront for free downloads and older products
+
+## Products
+- [Automate](https://pizzablufx.com/products/automate.html): Flagship 2027 Animation Plugin - create powerful, reusable in & out animations without keyframes
+- [ArrayMerge](https://pizzablufx.com/products/arraymerge.html) Flagship 2026 Layout Plugin - creates rows & grid layouts automatically
+- [Global Motion Blur](https://pizzablufx.com/products/motionblur.html): Free Plugin        - quickly turn motion blur on and off for your entire project for faster playback
+
+## Help & Articles
+- [Frequently Asked Questions](https://pizzablufx.com/faq.html): Q&A troubleshooting and licensing info
+- [Expressions Cheat Sheet Guide](https://pizzablufx.com/developer/expressions): Guide on DaVinci Resolve Fusion Expressions
+
+## External
+- [Discord Community](https://pizzablufx.com/discord)     (redirect) (invite link rotates)
+- [YouTube Channel](https://pizzablufx.com/youtube)       (redirect) (https://www.youtube.com/channel/UCxOrC01PVvxYe_JzB9Q8nqQ)
+
+## Legal & Other
+- [End User License Agreement](https://pizzablufx.com/eula.html): Sample copy of EULA
+- [Privacy Policy](https://pizzablufx.com/privacy.html)
+- [Community Thanks](https://pizzablufx.com/thanks): Community leaders and supporters
