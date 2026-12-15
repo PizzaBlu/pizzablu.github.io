@@ -44,4 +44,9 @@
 <!-- External Preconnects -->
 <link rel="preconnect" href="https://creem.io" crossorigin>
 
+{% if page.llms %}
+<!-- AI Slop -->
+<link rel="describedby" type="text/markdown" href="{{ page.llms | relative_url }}">
+{% endif %}
+
 {% seo %}
