@@ -1,3 +1,5 @@
+---
+---
 # PizzaBluFX
 An online store that sells high quality plugins for DaVinci Resolve & Fusion Studio by Blackmagic Design. Made by humans, for humans.
 
@@ -15,13 +17,13 @@ Focuses on Motion Designers and Video Editors looking for the fastest, easiest t
 - [ArrayMerge](https://pizzablufx.com/products/arraymerge.html) Flagship 2026 Layout Plugin - creates rows & grid layouts automatically
 - [Global Motion Blur](https://pizzablufx.com/products/motionblur.html): Free Plugin        - quickly turn motion blur on and off for your entire project for faster playback
 
+## Support / Education
+- [Discord Community]({{ site.links.discord }})
+- [YouTube Channel]({{ site.links.youtube }})
+
 ## Help & Articles
 - [Frequently Asked Questions](https://pizzablufx.com/faq.html): Q&A troubleshooting and licensing info
 - [Expressions Cheat Sheet Guide](https://pizzablufx.com/developer/expressions): Guide on DaVinci Resolve Fusion Expressions
-
-## External
-- [Discord Community](https://pizzablufx.com/discord)     (redirect) (invite link rotates)
-- [YouTube Channel](https://pizzablufx.com/youtube)       (redirect) (https://www.youtube.com/channel/UCxOrC01PVvxYe_JzB9Q8nqQ)
 
 ## Legal & Other
 - [End User License Agreement](https://pizzablufx.com/eula.html): Sample copy of EULA
