@@ -1,0 +1,128 @@
+# PizzaBluFX - Automate
+
+## About
+
+Automate is a tool for creating parametric in and out animations. These animations play at the start and end of the clip, even after it is trimmed on the timeline.
+
+Unlike keyframed animations, In/Out animations created with Automate respond to changes made on the timeline. For example, if you split a clip with an Automated "In Animations" each clip will get their own "In Animation."
+
+Unlike keyframed animations, the individual values for each start/hold/end value can be calculated using modifiers or expressions.
+
+The entire suite of Automate tools is developed with proprietary technologies in C++ for the most complete features and best performance.
+
+## Requirements
+ - macOS 26 or Windows 11.
+ - DaVinci Resolve Studio 21 or Fusion Studio 21.
+
+## Notes
+ - Not compatible with the free version of DaVinci Resolve.
+ - Linux is not supported.
+ - Optional free DRFX presets provide Edit Page compatibility, more presets are available in bundles.
+ - Automate can animate almost any property on the Fusion page.
+ - Made by humans, for humans.
+ - No mandatory subscription.
+
+## Features
+ - Create In/Out Animations from any property on the Fusion page:
+    - Numbers
+    - Points
+    - Text (word by word text animation)
+ - Sequential Animations: Chain Automate Nodes to play animations one after another.
+ - Create full in/out animations for your motion graphics in seconds by right-clicking the property and selecting modifiy with > Automate or Autosync.
+ - Smart Cache: reduced memory usage and improved playback performance.
+ - Perofrmances similarly to offical Blackmagic Design keyframes.
+ - Fast and easy to use.
+ - Comes with free, powerful and fast Edit Page presets powered by Automate.
+ - Create your own powerful, animated, presets without complicated techniques and advanced fusion knowledge.
+
+## Additional Features:
+ - Lifetime License: buy once and it's yours forever (two license seats)
+ - Quickly save default settings: every setting can individually update it's default so your default settings can easily be changed from project to project
+ - Edit Animations using on screen controls and the playhead position instead of typing in numbers
+ - Adjust your animations without opening fusion
+
+## Controls
+
+Automate is a Fusion Modifier for Numbers and Points, or as a Node.
+
+Automate has the following controls:
+ - Mode: In/Out/Both
+ - Start Value (Before In Animation)
+ - Hold Value (Between In/Out)
+ - End Value (After Out Animation)
+ - Units: Seconds/Frames
+ - Duration In
+ - Duration Out
+ - Delay In
+ - Delay Out
+ - Ease In
+    - Linear
+    - Easing Preset
+    - Custom Curve
+ - Ease Out
+    - Linear
+    - Easing Preset
+    - Custom Curve
+ - Play After (connect to a previous Automate animation for automatic timing)
+
+Automate also comes with Autosync, a modifier for creating secondary animations that stay in sync with an Automate Node/Modifier.
+
+Autosync has the following controls:
+ - Sync (connect to main Automate for timing)
+ - Start Value
+ - Hold Value
+ - End Value
+ - Optional Easing Override:
+    - Ease In
+        - Linear
+        - Easing Preset
+        - Custom Curve
+    - Ease Out
+        - Linear
+        - Easing Preset
+        - Custom Curve
+
+        ## Addons (free)
+
+## Additional Modifiers
+Automate also comes with the following tools:
+
+ - Text Animation:
+    - WordAnimation: Word by word animation modifier for Text+ that creates better looking, less laggy, word by word captions with less work than the follower modifier (compatible with SnapCaptions 2)
+    - TextInsert: A "format string" modifier that can be used to print many number and text inputs into a single text box with formatting.
+    - TextFormat: A simple capitalization and punctuation helper.
+ - Addons:
+    - BigExpression: A modifier with a multiline syntax highlighted expression editor and the ability to quickly save/load expressions to files.
+    - Blend: Linear interpolation for Numbers and Points.
+    - If: Conditional Switching.
+    - Playhead: Flexible Time/Playhead position modifier. Current playhead position in frames/seconds. Convert numbers between frames and seconds units. Create looped animations over time. Etc.
+    - TimeSpeed: Similar to the Fusion TimeSpeed node, but as a modifier. Delay and Speed settings.
+ - Nodes:
+    - Automate Node (without it's own Start/Hold/End values, for use with Autosync)
+    - PizzaControls (easily create and publish custom controls to the edit page with Automate Compositions)
+
+    
+## Advanced Developer Modifiers
+Used by built-in and third-party presets for faster performance and easier controls
+
+ - Math:
+    - Derivative: Compute the derivative of an animated value over time. 
+    - Direction: 2D Vector Derivative.
+    - QuadraticArc: Computes a quadratic (A->B->A) arc over an input period of 0-1.
+ - Tools:
+    - Blank (for macro controls)
+    - SliderGroup (for macro controls)
+    - Outline
+    - PositionButtons
+    - AngleButtons
+    - PublishResolution
+
+
+## Product Links
+- [Product page](https://pizzablufx.com/products/automate.html)
+- [Reference manual](https://pizzablufx.com/files/automate_manual.pdf)
+- [Video Manual](https://www.youtube.com/watch?v=_2qZkpBfHU4&list=PLTSORmgdF0Fs)
+
+## PizzaBluFX LInks
+- [Home](https://pizzablufx.com/)
+- [Frequently Asked Questions](https://pizzablufx.com/faq.html)
