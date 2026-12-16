@@ -19,98 +19,106 @@ bundles:
 llms: "/llms.txt"
 ---
 
-{% include product-carousel.html
-    title="Featured Products"
-    see_all=true
-    items=page.featured
-%}
+<main>
 
-<section class="info">
+    {% include product-carousel.html
+        title="Featured Products"
+        see_all=true
+        items=page.featured
+    %}
 
-    <h3>Made by People, for People</h3>
-    <blockquote>
-        <p>
-            From the first draft of a plugin to the pictures on the website, everything here is made for and created by humans.
-            Tools should make your life easier, not harder. I spend months researching, developing, testing and debugging so you don't have to.
-        </p>
-    </blockquote>
+    <section class="info">
 
-    <h3>About me</h3>
-    <blockquote>
-        <p>
-            I'm a Software Developer turned Video Editor. When I started using DaVinci Resolve I created my own set of tools that I felt were missing from my workflows.
-            Once my friends started using them they talked me into selling my tools before I realized how much work it would be.
-        </p>
-    </blockquote>
-    
-</section>
+        <h3>Made by People, for People</h3>
+        <blockquote>
+            <p>
+                From the first draft of a plugin to the pictures on the website, everything here is made for and created by humans.
+                Tools should make your life easier, not harder. I spend months researching, developing, testing and debugging so you don't have to.
+            </p>
+        </blockquote>
 
-<section>
-    <h2>Recent Videos</h2>
-    <div class="youtube-card-row">
-        {% include youtube-card.html id="recent-left" %}
-        {% include youtube-card.html id="recent-right" %}
-    </div>
-</section>
+        <h3>About me</h3>
+        <blockquote>
+            <p>
+                I'm a Software Developer turned Video Editor. When I started using DaVinci Resolve I created my own set of tools that I felt were missing from my workflows.
+                Once my friends started using them they talked me into selling my tools before I realized how much work it would be.
+            </p>
+        </blockquote>
+        
+    </section>
 
-<section>
-    <h2>Join the Community</h2>
-    <div class="discord-banner-invite">
-        <div class="discord-left">
-            <img src="/assets/pizzablu.png" alt="">
-            <div class="server-info">
-                <div class="server-name"><i class="fa-brands fa-discord"></i> PizzaBluFX</div>
-                <div class="server-details">Est. Jan 2026</div>
-            </div>
+    <section>
+        <h2>Recent Videos</h2>
+        <div class="youtube-card-row">
+            {% include youtube-card.html id="recent-left" %}
+            {% include youtube-card.html id="recent-right" %}
         </div>
-        <a href="{{ site.links.discord}}" target="_blank">Join</a>
-        <div class="discord-bg"></div>
-    </div>
-</section>
+    </section>
 
-<section class="info">
+    <section data-nosnippet>
+        <h2>Join the Community</h2>
+        <div class="discord-banner-invite">
+            <div class="discord-left">
+                <img src="/assets/pizzablu.png" alt="">
+                <div class="server-info">
+                    <div class="server-name"><i class="fa-brands fa-discord"></i> PizzaBluFX</div>
+                    <div class="server-details">Est. Jan 2026</div>
+                </div>
+            </div>
+            <a href="{{ site.links.discord}}" target="_blank">Join</a>
+            <div class="discord-bg"></div>
+        </div>
+    </section>
 
-    <h3>Have an idea for a tool?</h3>
-    <blockquote>
-        <p>I develop Plugins, Fuses, Macros, and Scripts. I also offer Consulting, Design, and Video Editing services. Reach out via <a href="{{ site.links.discord }}">Discord</a> or email for pricing information or to request a product.</p>
-    </blockquote>
+</main>
 
-    <h3>Need Help?</h3>
-    <blockquote>
-        <p>
-            Join the <a href="{{ site.links.discord }}">Discord Community</a> to ask your question or check out the <a href="{{ site.links.faq }}">Frequently Asked Questions</a> page.
-        </p>
-    </blockquote>
+<aside>
 
-</section>
+    <section class="info">
 
-<section class="info index">
-    <ul class="list-row">
+        <h3>Have an idea for a tool?</h3>
+        <blockquote>
+            <p>I develop Plugins, Fuses, Macros, and Scripts. I also offer Consulting, Design, and Video Editing services. Reach out via <a href="{{ site.links.discord }}">Discord</a> or email for pricing information or to request a product.</p>
+        </blockquote>
 
-        <li> <h4>Developer</h4>
-            <ul>
-                <li><a href="/developer/tags">Fusion SDK Tags</a></li>
-                <li><a href="/developer/fuses/intro.html">Fuse 101 Guide</a></li>
-            </ul>
-        </li>
+        <h3>Need Help?</h3>
+        <blockquote>
+            <p>
+                Join the <a href="{{ site.links.discord }}">Discord Community</a> to ask your question or check out the <a href="{{ site.links.faq }}">Frequently Asked Questions</a> page.
+            </p>
+        </blockquote>
 
-        <li> <h4>Articles</h4>
-            <ul>
-                <li><a href="/developer/expressions">Expressions Cheat Sheet</a></li>
-                <li><a href="{{ site.links.faq }}">Frequently Asked Questions (FAQ)</a></li>
-            </ul>
-        </li>
+    </section>
 
-        <li> <h4>External</h4>
-            <ul>
-                <li><a href="{{ site.links.kofi }}">Ko-Fi</a></li>
-                <li><a href="{{ site.links.portal}}">Creem Portal</a></li>
-                <li><a href="{{ site.links.youtube }}">YouTube</a></li>
-            </ul>
-        </li>
+    <section class="info index">
+        <ul class="list-row">
 
-    </ul>
-</section>
+            <li> <h4>Developer</h4>
+                <ul>
+                    <li><a href="/developer/tags">Fusion SDK Tags</a></li>
+                    <li><a href="/developer/fuses/intro.html">Fuse 101 Guide</a></li>
+                </ul>
+            </li>
+
+            <li> <h4>Articles</h4>
+                <ul>
+                    <li><a href="/developer/expressions">Expressions Cheat Sheet</a></li>
+                    <li><a href="{{ site.links.faq }}">Frequently Asked Questions (FAQ)</a></li>
+                </ul>
+            </li>
+
+            <li> <h4>External</h4>
+                <ul>
+                    <li><a href="{{ site.links.kofi }}">Ko-Fi</a></li>
+                    <li><a href="{{ site.links.portal}}">Creem Portal</a></li>
+                    <li><a href="{{ site.links.youtube }}">YouTube</a></li>
+                </ul>
+            </li>
+
+        </ul>
+    </section>
+
+</aside>
 
 <script type="module" defer>
     import { YouTubeChannel } from "/js/youtube.js";
