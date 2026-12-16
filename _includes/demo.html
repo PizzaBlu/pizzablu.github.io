@@ -12,5 +12,11 @@
     >
         <div class="spinner"></div>
     </div>
+
+    {% if include.info %}
+    <blockquote class="info">
+        {{ include.info }}
+    </blockquote>
+    {% endif %}
 </section>
 {% endif %}

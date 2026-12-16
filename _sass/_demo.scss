@@ -26,4 +26,9 @@ section.demo {
     video {
         @include video-style;
     }
+
+    blockquote {
+        width: 100%;
+        font-size: 0.85em;
+    }
 }
