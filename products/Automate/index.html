@@ -11,7 +11,7 @@ product:
     id: automate
     price: $40
     checkout: "https://www.creem.io/payment/prod_6jNhOyZglnOHOajOMIvJTY"
-    box: "/products/Automate/box.png"
+    box: "/products/automate/box.png"
     goodbye: keyframes
     video: "https://www.youtube.com/watch?v=_2qZkpBfHU4&list=PLTSORmgdF0Fs"
 
@@ -25,25 +25,31 @@ bundles:
 llms: /products/automate/llms.txt
 ---
 
-{% include product-carousel.html
+<!-- {% include product-carousel.html
     title="Creator Bundles"
     items=page.bundles
-%}
+%} -->
 
 {% include demo.html
     title="Animate More, Work Less"
-    subtitle="Animate Common Patterns in Seconds"
-    video="/products/Automate/video/demo-animate.mp4"
+    subtitle="Create Common Animations in Seconds"
+    video="/products/automate/video/demo-animate.mp4"
 %}
 
 {% include demo.html
     title="Animations that keep up with you"
     subtitle="In & Out animations stay with your clip, even when you cut it"
-    video="/products/Automate/video/demo-split.mp4"
+    video="/products/automate/video/demo-split.mp4"
+%}
+
+{% include demo.html
+    title="Smarter Text Animation"
+    subtitle="Word By Word Animation Modifier does the boring part for you"
+    video="/products/automate/video/demo-wordanimation.mp4"
 %}
 
 {% include inspector.html
-    img="/products/Automate/inspector/AutomateSpline.png"
+    img="/products/automate/inspector/AutomateSpline.png"
     alt="DaVinci Resolve inspector for Automate Modifier"
     right=true
     title="A new way to Animate"
@@ -61,7 +67,7 @@ llms: /products/automate/llms.txt
 %}
 
 {% include inspector.html
-    img="/products/Automate/inspector/AutosyncSpline.png"
+    img="/products/automate/inspector/AutosyncSpline.png"
     alt="DaVinci Resolve inspector for Autosync Modifier"
     right=false
     title="Always in Sync"
@@ -79,13 +85,31 @@ llms: /products/automate/llms.txt
 {% include demo.html
     title="Advanced Fusion Toolkit"
     subtitle="Create powerful procedural animations with Automation Nodes"
-    video="/products/Automate/video/demo-nodes.mp4"
+    video="/products/automate/video/demo-nodes.mp4"
 %}
 
 {% include demo.html
     title="Animation Groups"
-    subtitle="Control as many Animations as you want with one slider"
-    video="/products/Automate/video/demo-sync.mp4"
+    subtitle="Control many animations with one slider using Autosync"
+    video="/products/automate/video/demo-sync.mp4"
+%}
+
+{% include inspector.html
+    img="/products/automate/assets/expression_modifier.png"
+    alt="DaVinci Resolve inspector for Autosync Modifier"
+    right=true
+    title="Expression Editor"
+    subtitle="No more tabbing out to a text editor"
+    body="
+
+<p>A dedicated expression modifier</p>
+<ul>
+    <li>Larger Text Box</li>
+    <li>Syntax Highlighting</li>
+    <li>Quickly Save & Load Expressions</li>
+    <li>Expressions on Numers, Points and Text</li>
+</ul>
+"
 %}
 
 <section class="faq">
