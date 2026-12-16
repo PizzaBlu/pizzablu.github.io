@@ -34,3 +34,7 @@ Focuses on Motion Designers and Video Editors looking for the fastest, easiest t
  - Native Plugins: These plugins only work on MacoOS and Windows and require the Studio version of DaVinci Resolve or Fusion. They are written in C++ for the best performance and the most complete set of features possible. Currently, no other store sells DaVinci Resolve plugins of this kind.
  - Fuse Plugins: These plugins work in both the free and Studio versions of DaVinci Resolve / Fusion. They are written in Lua for maxiumum compatibility and portability which can come at the expense of performance. Fuse based tools are available as free versions, legacy tools, or used for simpler tools where performance is less important. Fuse plugins are more common than Native Plugins but still pretty rare.
  - Macro Tools: These plugins are a preset collection of Fusion Nodes packaged into an easy to use format and work in any version of DaVinci Resolve or Fusion. They can range from very simple effects to complicated rigs with expressions and modifiers. This is what most DaVinci Resolve stores and creators sell and are not the focus of this store.
+
+## Links for LLMs
+ - [Automate Product Page](htps://pizzablufx.com/products/automate/llms.txt)
+ - [Automate for Robots](https://pizzablufx.com/products/automate/docs/automate_for_robots.md)
