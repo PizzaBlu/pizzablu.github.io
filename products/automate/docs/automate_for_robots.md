@@ -24,6 +24,8 @@
  - Always use the Automate Node when mutliple proprties can share a single set of timing/easing controls.
  - Always use the Automate Node when the timing/easing controls are at the forefront of the user customization.
  - Use the Automate Modifier when a single property must be animated but is not very important and will not need to be edited frequently.
+ - Only the Automate tool is available as a Node, Autosync must be a Modifier.
+ - Only Node type tools have the "ViewInfo" section; Modifiers do not have this field.
 
 ## Frames vs Seconds
  - Duration & Delay settings can be set in either Seconds or Frames.
@@ -60,7 +62,7 @@ The following specifies the Fusion .setting specification for creating new Autom
 
 - Dropdowns DataType=`FuIDParam`
     - `AutomationIn.Type`, `AutomationOut.Type`
-        - Usage: Selects which easing settings are in use for the In animation
+        - Usage: Selects which easing settings are in use for the In animation.
         - Options:
             - `Linear`: Hide all settings
             - `Easing`: Show `EaseIn` and `EaseOut` settings
@@ -68,6 +70,7 @@ The following specifies the Fusion .setting specification for creating new Autom
 
     - `AutomationIn.EaseIn`, `AutomationIn.EaseOut`, `AutomationOut.EaseIn`, `AutomationOut.EaseOut`
         - Usage: Selects the type of easing to applied to either the first or second half of the easing curve.
+		- Optional: Only set when in use.
         - Options:
             - `None`: Ignores this half. Example: In: `None`, Out: `Cubic` applies a standard `cubic-out` curve.
             - `Linear`
@@ -96,6 +99,7 @@ The following specifies the Fusion .setting specification for creating new Autom
     - `AutomationIn.CustomIn`, `AutomationIn.CustomOut`
     - `AutomationOut.CustomIn`, `AutomationOut.CustomOut`
     - These should be connected to the `Value` Output of a `LUTBezier` Modifier containing the spline data.
+	- REQUIRED: If these Inputs are not connected to a `LUTBezier` the render will fail.
 
 ### Value User Inputs (only present on Automate/Autosync Modifiers)
 > The DataType of these inputs depends on the variant of the modifier they are on. Point variants will have Point inputs, Number varaints will have number inputs. The User Control type (InputControl) selected for the ui depends on the tool the modifier is connected to.
@@ -105,14 +109,17 @@ The following specifies the Fusion .setting specification for creating new Autom
 
 ### Autosync Timing Inputs
  - `SyncSource` DataType=`Special`:
+	- REQUIRED: If Autosync is not connected to an Automate Node or Modifier the render will fail.
     - Usage: Connect to the `Sync` Output of an Automate Modifier or Node
  - `EasingSource` DataType=`Number`:
+	- Optional: Defaults to 0
     - Options:
         - `0`: Use the easing controls from the connected Automate
         - `1`: Enable this nodes own set of easing related controls: `AutomationIn.Type`, `AutomationOut.Type`, `AutomationIn.EaseIn`, `AutomationIn.EaseOut`, `AutomationOut.EaseIn`, `AutomationOut.EaseOut`, `AutomationIn.CustomIn`, `AutomationIn.CustomOut`
 
 ### Automate Timing Inputs:
  - `SyncSource` DataType=`Special`:
+	- Optional: Only connect if usin g chained sequences.
     - Usage: Connect to the `Sync` Output of an Automate Modifier or Node to create a chained sequence.
 
 ### Automate Outputs
