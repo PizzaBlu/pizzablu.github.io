@@ -46,7 +46,7 @@
 
 {% if page.llms %}
 <!-- AI Slop -->
-<link rel="describedby" type="text/markdown" href="{{ page.llms | relative_url }}">
+<link rel="describedby" type="text/markdown" href="{{ site.url }}{{ page.llms }}">
 {% endif %}
 
 {% seo %}
