@@ -29,8 +29,10 @@
         {% assign hero-title = page.hero-title | default: page.title %}
         <h1 id="hero-title">{{ hero-title }}</h1>
         <h2 id="hero-subtitle"><span>{{ page.hero-description }}</span></h2>
-        {% include hero-links.html links=include.links %}
+        <nav>
+            {% include hero-links.html links=include.links %}
+        </nav>
     </div>
     <div class="hero-spacer"></div>
-    
+
 </header>
