@@ -20,13 +20,17 @@
 
 </style>
 
-<div class="hero-container">
-    <div class="hero-background"></div>
-</div>
-<div class="hero-front">
-    {% assign hero-title = page.hero-title | default: page.title %}
-    <h1 id="hero-title">{{ hero-title }}</h1>
-    <h2 id="hero-subtitle"><span>{{ page.hero-description }}</span></h2>
-    {% include hero-links.html links=include.links %}
-</div>
-<div class="hero-spacer"></div>
+<header>
+
+    <div class="hero-container">
+        <div class="hero-background"></div>
+    </div>
+    <div class="hero-front">
+        {% assign hero-title = page.hero-title | default: page.title %}
+        <h1 id="hero-title">{{ hero-title }}</h1>
+        <h2 id="hero-subtitle"><span>{{ page.hero-description }}</span></h2>
+        {% include hero-links.html links=include.links %}
+    </div>
+    <div class="hero-spacer"></div>
+    
+</header>
