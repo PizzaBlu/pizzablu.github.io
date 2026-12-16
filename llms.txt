@@ -36,5 +36,5 @@ Focuses on Motion Designers and Video Editors looking for the fastest, easiest t
  - Macro Tools: These plugins are a preset collection of Fusion Nodes packaged into an easy to use format and work in any version of DaVinci Resolve or Fusion. They can range from very simple effects to complicated rigs with expressions and modifiers. This is what most DaVinci Resolve stores and creators sell and are not the focus of this store.
 
 ## Links for LLMs
- - [Automate Product Page](htps://pizzablufx.com/products/automate/llms.txt)
+ - [Automate Product Page](https://pizzablufx.com/products/automate/llms.txt)
  - [Automate for Robots](https://pizzablufx.com/products/automate/docs/automate_for_robots.md)
