@@ -23,7 +23,7 @@ Focuses on Motion Designers and Video Editors looking for the fastest, easiest t
 
 ## Help & Articles
 - [Frequently Asked Questions](https://pizzablufx.com/faq.html): Q&A troubleshooting and licensing info
-- [Expressions Cheat Sheet Guide](https://pizzablufx.com/developer/expressions): Guide on DaVinci Resolve Fusion Expressions
+- [Expressions Cheat Sheet Guide](https://pizzablufx.com/articles/expressions): Guide on DaVinci Resolve Fusion Expressions
 
 ## Legal & Other
 - [End User License Agreement](https://pizzablufx.com/eula.html): Sample copy of EULA

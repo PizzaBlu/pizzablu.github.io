@@ -1,0 +1,9 @@
+<div class="simple-split">
+    {% if include.href %}<a href="{{ include.href }}" target="_blank">{% endif %}
+        <img src="{{ include.img }}" alt="{{ include.alt }}">
+    {% if include.href %}</a>{% endif %}
+    <div class="simple-split-text">
+        <h3 class="simple-split-title">{{ include.title }}</h3>
+        <div>{{ include.body }}</div>
+    </div>
+</div>

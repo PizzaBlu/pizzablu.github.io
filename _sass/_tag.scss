@@ -1,0 +1,29 @@
+@mixin tag($hue, $alpha: 80%, $bg_alpha: 50%, $sat: 100%, $lum: 50%) {
+    border: 1px solid hsla($hue, $sat, $lum, $alpha);
+    background-color: hsla(
+        $hue,
+        $sat * 0.5,
+        $lum * 0.5,
+        $bg_alpha
+    );
+}
+
+span.tag {
+    border-radius: 10000px;
+    padding: 0.1em 1em;
+    padding-bottom: 0.15em;
+    margin: 0em 0.2em;
+    font-size: 0.8em;
+
+    &.blue {
+        @include tag(216);
+    }
+
+    &.green {
+        @include tag(140, 60%, 30%);
+    }
+
+    &.red {
+        @include tag(350, 80%);
+    }
+}

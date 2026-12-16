@@ -5,6 +5,7 @@ $breakpoint-mobile: {{ site.breakpoints.mobile }};
 $breakpoint-big: {{ site.breakpoints.big }};
 
 @import "theme";
+@import "tag";
 @import "shadows";
 @import "h";
 @import "link";
@@ -24,3 +25,4 @@ $breakpoint-big: {{ site.breakpoints.big }};
 @import "list";
 @import "youtube-card";
 @import "discord";
+@import "simple-split";
