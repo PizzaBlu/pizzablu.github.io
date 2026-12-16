@@ -10,6 +10,8 @@ Unlike keyframed animations, the individual values for each start/hold/end value
 
 The entire suite of Automate tools is developed with proprietary technologies in C++ for the most complete features and best performance.
 
+An `automate_for_robots.md` file is available with a complete specification of Automate, see below.
+
 ## Requirements
  - macOS 26 or Windows 11.
  - DaVinci Resolve Studio 21 or Fusion Studio 21.
@@ -122,6 +124,7 @@ Used by built-in and third-party presets for faster performance and easier contr
 - [Product page](https://pizzablufx.com/products/automate.html)
 - [Reference manual](https://pizzablufx.com/files/automate_manual.pdf)
 - [Video Manual](https://www.youtube.com/watch?v=_2qZkpBfHU4&list=PLTSORmgdF0Fs)
+- [Automate for Robots](https://pizzablufx.com/products/automate/docs/automate_for_robots.md): llm formatted guide to generating Automate based animations and macros
 
 ## PizzaBluFX LInks
 - [Home](https://pizzablufx.com/)
