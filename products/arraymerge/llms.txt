@@ -10,7 +10,7 @@ ArrayMerge is available for sale via the pizzablufx web store (https://pizzabluf
  - Per-layer layout controls
  - Improved Performance
  - Up to 64 inputs per node (10 in free version)
- - Images are not cropped to the canvas (advanced DoD support)
+ - Images can extend beyond the background without clipping (advanced DoD support)
  - Filter Settings
  - Auto Resize inputs to be the same width or height
  - Alignment settings
