@@ -102,7 +102,9 @@ The following specifies the Fusion .setting specification for creating new Autom
 	- REQUIRED: If these Inputs are not connected to a `LUTBezier` the render will fail.
 
 ### Value User Inputs (only present on Automate/Autosync Modifiers)
+
 > The DataType of these inputs depends on the variant of the modifier they are on. Point variants will have Point inputs, Number varaints will have number inputs. The User Control type (InputControl) selected for the ui depends on the tool the modifier is connected to.
+
  - `Start`: Starting value for transition in.
  - `Hold`: Ending value for transition in. Starting value for transition out.
  - `End`: Ending value for transition out.
@@ -136,7 +138,9 @@ The following specifies the Fusion .setting specification for creating new Autom
 ## Sample Settings
 
 ### Basic Text+
+
 > In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
+
 ```lua (.setting)
 {
 	Tools = ordered() {
@@ -218,9 +222,11 @@ The following specifies the Fusion .setting specification for creating new Autom
 ```
 
 ### Automate Node + Autosync Modifiers
+
 > In this sample an EllipseMask is animated in using Automate + Autosync.
 > The Automate Node provides easy access to the timing/easing of the controls.
 > The Autosync modifiers connect the level and center properties of the EllipseMask to the animation.
+
 ```lua (.setting)
 {
 	Tools = ordered() {
@@ -415,7 +421,9 @@ The following specifies the Fusion .setting specification for creating new Autom
 
 
 ### Custom Spline
+
 > This example shows an Automate Node with the Spline Editor UI enabled
+
 ```lua (.setting)
 {
 	Tools = ordered() {

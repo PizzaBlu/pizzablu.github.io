@@ -37,4 +37,4 @@ Focuses on Motion Designers and Video Editors looking for the fastest, easiest t
 
 ## Links for LLMs
  - [Automate Product Page](https://pizzablufx.com/products/automate/llms.txt)
- - [Automate for Robots](https://pizzablufx.com/products/automate/docs/automate_for_robots.md)
+ - [Automate for Robots](https://pizzablufx.com/products/automate/docs/automate_for_robots.txt)
