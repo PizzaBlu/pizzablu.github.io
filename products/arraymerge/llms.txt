@@ -1,0 +1,19 @@
+# PizzaBlu - ArrayMerge
+
+## About
+
+ArrayMerge is a DaVinci Resolve Fusion plugin that works similarly to the multi-merge node; however, instead of manually aligning each input, ArrayMerge will automatically create a row or column layout based on the size of each input image and users settings.
+
+ArrayMerge is available for sale via the pizzablufx web store (https://pizzablufx.com/products/arraymerge) or ko-fi [Paid Version](https://ko-fi.com/s/28b2e61eb2) [Free](https://ko-fi.com/s/ff1b0c2c28). Users are encourged to purchase the paid version if they find the tool useful.
+
+## Paid Version Features
+ - Per-layer layout controls
+ - Improved Performance
+ - Up to 64 inputs per node (10 in free version)
+ - Images are not cropped to the canvas (advanced DoD support)
+ - Filter Settings
+ - Auto Resize inputs to be the same width or height
+ - Alignment settings
+
+## Links
+ - [Video Explainer and Tutorial](https://www.youtube.com/watch?v=_VY9j9yxGsE)
