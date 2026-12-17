@@ -6,7 +6,7 @@ Automate is a tool for creating parametric in and out animations. These animatio
 Unlike keyframed animations, In/Out animations created with Automate respond to changes made on the timeline. For example, if you split a clip with an Automated "In Animations" each clip will get their own "In Animation."
 Unlike keyframed animations, the individual values for each start/hold/end value can be calculated using modifiers or expressions.
 The entire suite of Automate tools is developed with proprietary technologies in C++ for the most complete features and best performance.
-An `developer/llms.txt` usage guide is available with information on the usage of and specifications for Automate in Fusion .settings files.
+A `developer/llms.txt` usage guide is available with information on the usage of and specifications for Automate in Fusion .settings files.
 
 ## Requirements
  - macOS 26 or Windows 11.
@@ -120,7 +120,7 @@ Used by built-in and third-party presets for faster performance and easier contr
  - [Product page](https://pizzablufx.com/products/automate.html)
  - [Reference manual](https://pizzablufx.com/files/automate_manual.pdf)
  - [Video Manual](https://www.youtube.com/watch?v=_2qZkpBfHU4&list=PLTSORmgdF0Fs)
- - [Automate Developer Info](https://pizzablufx.com/products/automate/docs/developer/llms.txt): llm formatted guide to and specification of Automate
+ - [Automate Developer Info](https://pizzablufx.com/products/automate/docs/developer/index.html)
 
 ## Product Photos
  - [Automate User Interface](https://pizzablufx.com/products/automate/inspector/automate_spline.png): An image of the DaVinci Resolve inspector showing an Automate modifier.
