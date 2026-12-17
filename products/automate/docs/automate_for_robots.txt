@@ -135,6 +135,125 @@ The following specifies the Fusion .setting specification for creating new Autom
  - `PizzaBlu.Autosync.Spline`: Autosync Number Modifier
  - `PizzaBlu.Autosync.Path`: Autosync Point Modifier
 
+
+## Macros
+
+### Automate macros
+
+Use the following Inputs snippit sample when publishing Automates controls to a Macro. Note that many of Automates controls use special formatting and must be added/removed in groups to preserve the ui layout.
+
+```lua (.setting)
+
+	Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction" },
+
+	Automate1_Time = InstanceInput { SourceOp = "Automate1", Source = "Time" },
+	Automate1_SyncSource = InstanceInput { SourceOp = "Automate1", Source = "SyncSource" },
+	Automate1_Units = InstanceInput { SourceOp = "Automate1", Source = "Units" },
+	Automate1_DurationFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesIn", Default = 60 },
+	Automate1_DurationFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesOut", Default = 60 },
+	Automate1_DurationSecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsIn", Default = 1 },
+	Automate1_DurationSecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsOut", Default = 1 },
+	Automate1_DelayFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesIn", Default = 0 },
+	Automate1_DelayFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesOut", Default = 0 },
+	Automate1_DelaySecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsIn", Default = 0 },
+	Automate1_DelaySecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsOut", Default = 0 },
+
+	["Automate1_AutomationIn.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Nest" },
+	["Automate1_AutomationIn.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Type" },
+	["Automate1_AutomationIn.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseIn", Width = 0.5 },
+	["Automate1_AutomationIn.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseOut", Width = 0.5 },
+	["Automate1_AutomationIn.CustomIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.CustomIn" },
+
+	["Automate1_AutomationOut.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Nest" },
+	["Automate1_AutomationOut.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Type" },
+	["Automate1_AutomationOut.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseIn", Width = 0.5 },
+	["Automate1_AutomationOut.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseOut", Width = 0.5 },
+	["Automate1_AutomationOut.CustomOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.CustomOut" },
+
+	Automate1_BrandIcon = InstanceInput { SourceOp = "Automate1", Source = "BrandIcon" },
+	Automate1_BrandLink = InstanceInput { SourceOp = "Automate1", Source = "BrandLink" },
+```
+
+### Macro Decoration
+
+> When creating `Macros` or `Groups` using Automate, consider using the following template to add Automate branding, versioning, and update buttons to the macro when appropriate.
+
+Update UI (should be placed at the top, these inputs are only visible when an update is available):
+ - PresetTool1_PresetUpdateText
+ - PresetTool1_PresetUpdateButton
+ - PresetTool1_PresetUpdateSeparator
+
+Automate Footer - example: "Powered by Automate - 0.55.0" (should be placed at bottom, all of these settings should be present for correct formatting):
+ - PresetTool1_PresetIcons
+ - PresetTool1_PresetText
+ - PresetTool1_PresetVersion
+
+If the controls immediately preceding the Automate Footer are in a nest, use the following snippit to add a seperator before the footer:
+```lua
+Separator1 = Input {
+	Type = "Separator",
+	Page = "Controls",
+},
+```
+
+Full Macro Decoration Sample:
+
+```lua (.setting)
+{
+	Tools = ordered() {
+		MacroTool1 = MacroOperator {
+			CtrlWZoom = false,
+			Inputs = ordered() {
+				PresetTool1_PresetUpdateText = InstanceInput {
+					SourceOp = "PresetTool1",
+					Source = "PresetUpdateText",
+					Page = "Controls",
+					Width = -1,
+					Default = 0,
+				},
+				PresetTool1_PresetUpdateButton = InstanceInput {
+					SourceOp = "PresetTool1",
+					Source = "PresetUpdateButton",
+					Default = 0,
+				},
+				PresetTool1_PresetUpdateSeparator = InstanceInput {
+					SourceOp = "PresetTool1",
+					Source = "PresetUpdateSeparator",
+				},
+				PresetTool1_PresetIcons = InstanceInput {
+					SourceOp = "PresetTool1",
+					Source = "PresetIcons",
+					Default = 0,
+				},
+				PresetTool1_PresetText = InstanceInput {
+					SourceOp = "PresetTool1",
+					Source = "PresetText",
+					Width = -1,
+				},
+				PresetTool1_PresetVersion = InstanceInput {
+					SourceOp = "PresetTool1",
+					Source = "PresetVersion",
+				},
+			},
+			ViewInfo = GroupInfo { Pos = { 0, 0 } },
+			Tools = ordered() {
+				PresetTool1 = PizzaBlu.Automate.PresetTool {
+					PluginInfo = {
+						Version = "0.0.0",
+						Release = 0,
+						API = 0
+					},
+					CtrlWZoom = false,
+					CtrlWShown = false,
+					ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
+				}
+			},
+		}
+	},
+	ActiveTool = "MacroTool1"
+}
+```
+
 ## Sample Settings
 
 ### Basic Text+
