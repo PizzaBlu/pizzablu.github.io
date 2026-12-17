@@ -47,8 +47,8 @@
 {% if page.llms %}
     <!-- AI Slop -->
     {% for llm in page.llms %}
-        <link rel="describedby" type="text/markdown" href="{{ site.url }}{{ llm }}" title="LLM Documentation">
-        <link rel="alternate" type="text/plain" href="{{ site.url }}{{ llm }}" title="LLM Documentation">
+        <link rel="describedby" type="text/markdown" href="{{ llm | absolute_url }}" title="LLM Documentation">
+        <link rel="alternate" type="text/plain" href="{{ llm | absolute_url }}" title="LLM Documentation">
     {% endfor %}
 {% endif %}
 

@@ -24,6 +24,6 @@
         </p>
     </div>
     {% for llm in page.llms %}
-        <a href="{{ site.url }}{{ llm }}" class="hidden">llms</a>
+        <a href="{{ llm | absolute_url }}" class="hidden">llms</a>
     {% endfor %}
 </footer>

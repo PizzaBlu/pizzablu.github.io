@@ -10,7 +10,7 @@ Unlike keyframed animations, the individual values for each start/hold/end value
 
 The entire suite of Automate tools is developed with proprietary technologies in C++ for the most complete features and best performance.
 
-An `automate_for_robots.md` file is available with a complete specification of Automate, see below.
+An `automate_for_robots.txt` markdown file is available with a complete specification of Automate, see below.
 
 ## Requirements
  - macOS 26 or Windows 11.
