@@ -159,7 +159,23 @@ Automate1LookupOut = LUTBezier {
 
 ### Automate macros
 
-Use the following Inputs snippit sample when publishing Automates controls to a Macro. Note that many of Automates controls use special formatting and must be added/removed in groups to preserve the ui layout.
+Use the following Inputs snippit sample when publishing Automates controls to a Macro.
+     - Many of Automates controls use special formatting and must be added/removed in groups to preserve the ui layout.
+     - Avoid creating your own nests. Instead use the included nests to ensure proper formatting.
+     - Grouping:
+         - Time: `Automate1_Time` (nest), `Automate1_SyncSource`,
+             - `Automate1_Units`
+             - `Automate1_DurationFramesIn`, `Automate1_DurationFramesOut`, `Automate1_DurationSecondsIn`, `Automate1_DurationSecondsOut`
+             - `Automate1_DelayFramesIn`, `Automate1_DelayFramesOut`, `Automate1_DelaySecondsIn`, `Automate1_DelaySecondsOut`
+         - Ease In: `"Automate1_AutomationIn.Nest"` (nest)
+             - `"Automate1_AutomationIn.Type"`
+             - `"Automate1_AutomationIn.EaseIn"`, "Automate1_AutomationIn.EaseOut"
+             - `"Automate1_AutomationIn.CustomIn"`
+         - Ease Out: `"Automate1_AutomationOut.Nest"` (nest)
+            - `"Automate1_AutomationOut.Type"`
+            - `"Automate1_AutomationOut.EaseIn"`, "Automate1_AutomationOut.EaseOut"
+            - `"Automate1_AutomationOut.CustomIn"`
+         - `Automate1_BrandIcon`, `Automate1_BrandLink`
 
 ```lua (.setting)
 	Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction" },
@@ -227,6 +243,7 @@ Separator1 = Input {
 ### Pages
  - Because Automate can offer so many controls, you may want to assign it a dedicated page to keep things simpler for the user.
  - To add pages, you must include `Page = "name"` to every control. `Page = "Controls"` serves as a good default.
+ - Consider the order of the pages. They will appear in the order they appear. Typically "Controls" is first and "Automate" is last.
 
 ## Troubleshooting & Tips
  - Make sure to never include invalid characters, stick to normal ascii characters outside of strings.
