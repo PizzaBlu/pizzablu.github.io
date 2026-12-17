@@ -271,13 +271,13 @@ The following files document example use cases of extra features included in aut
      - [Word by Word Karaoke Animation](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_word_by_word_text.txt): Sample word-by-word karaoke-style write on effect using `PizzaBlu.Automate.WordAnimation`.
      - [Word by Word Map](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_word_by_word_reference.txt): Lists many of the WordAnimation Modifier Inputs. All of the shading elements are present and have the same settings available as shading element 1.
      - Usage:
-         - Only properties Modified with Automate, or otherwise keyframed, are enabled.
+         - Only properties Modified with Automate, or otherwise keyframed, are enabled (SourceOp + Source).
          - Each property has 3 values:
              - `In` An in animation for the word, starting on frame 0.
              - `Next` (called Out in the UI) An animation playing while the next words `In` animation plays.
              - `Emphasis`: An animation replacing `In` for words selected as emphasis using `Keywords`.
              - `In` and `Next` usually combine multiplicatively, so you may want to animate `In` from 0 to 30 and `Next` from 1 to 0.
-                 - Angles combine additively.
+                 - Angles and Positions combine additively.
          - `Keywords` space-seperated:
              - Words in this box are matched against `StlyedText` and use the `Emphasis` animation instead of the regular `In` animation.
              - Numbers in this box are treaded as word indices (starting at 1).
