@@ -23,4 +23,7 @@
             {% include email.html user="support" domain="pizzablufx" tld="com" text="Contact Support" %}
         </p>
     </div>
+    {% for llm in page.llms %}
+        <a href="{{ site.url }}{{ llm }}" class="hidden">llms</a>
+    {% endfor %}
 </footer>

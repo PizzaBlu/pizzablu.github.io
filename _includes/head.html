@@ -45,9 +45,11 @@
 <link rel="preconnect" href="https://creem.io" crossorigin>
 
 {% if page.llms %}
-<!-- AI Slop -->
-<link rel="describedby" type="text/markdown" href="{{ site.url }}{{ page.llms }}" title="LLM Documentation Index">
-<link rel="alternate" type="text/plain" href="{{ site.url }}{{ page.llms }}" title="LLM Documentation Index">
+    <!-- AI Slop -->
+    {% for llm in page.llms %}
+        <link rel="describedby" type="text/markdown" href="{{ site.url }}{{ llm }}" title="LLM Documentation">
+        <link rel="alternate" type="text/plain" href="{{ site.url }}{{ llm }}" title="LLM Documentation">
+    {% endfor %}
 {% endif %}
 
 {% seo %}
