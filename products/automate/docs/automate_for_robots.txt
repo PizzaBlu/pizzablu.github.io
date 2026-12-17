@@ -248,3 +248,6 @@ Separator1 = Input {
  - [Custom Spline](https://pizzablufx.com/products/automate/docs/robot_samples/automate_custom_spline.txt): This example shows an Automate Node with the Spline Editor UI enabled.
  - [Basic Macro](https://pizzablufx.com/products/automate/docs/robot_samples/automate_basic_macro.txt): This example shows a full Automate based Macro. The Autosync/Automate Start/End/Hold values do not need to be visable here because the FontSize property is exposed and the Automate values will be editable using that.
  - [Macro Decoration](https://pizzablufx.com/products/automate/docs/robot_samples/automate_macro_decoration.txt)
+ - [Flow Grid](https://pizzablufx.com/products/automate/docs/robot_samples/automate_flow_grid.txt): Nodes Named [a-c][1-6] are arranged in a normally-packed grid. Generally nodes should be layed out like this.
+ - [GroupOperator Grid](https://pizzablufx.com/products/automate/docs/robot_samples/automate_group_grid.txt): Similar to flow_grid but inside a GroupOperator or MacroOperator.
+ - [Tight Grid](https://pizzablufx.com/products/automate/docs/robot_samples/automate_tight_grid.txt): This is a staggered grid, nodes should never be packed tighter than this.
