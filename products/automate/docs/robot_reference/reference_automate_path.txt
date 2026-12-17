@@ -2,7 +2,6 @@
 
 - `AutomationIn.CustomIn`
   - DataType: `LookUpTable`
-  - InputControl: `SplineControl`
 
 - `AutomationIn.EaseIn`
   - DataType: `FuID`
@@ -23,7 +22,6 @@
 
 - `AutomationOut.CustomOut`
   - DataType: `LookUpTable`
-  - InputControl: `SplineControl`
 
 - `AutomationOut.EaseIn`
   - DataType: `FuID`
