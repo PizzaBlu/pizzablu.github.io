@@ -2,21 +2,6 @@
 	Tools = ordered() {
 		PizzaKaraoke = GroupOperator {
 			CtrlWZoom = false,
-			Colors = { TileColor = { R = 0.474509803921569, G = 0.658823529411765, B = 0.815686274509804 }, },
-			UserControls = ordered() {
-				Text = ControlPage {
-					CT_Priority = 0,
-					CTID_DIB_ID = "Icons.Tools.Tabs.Text",
-				},
-				Style = ControlPage {
-					CT_Priority = 0,
-					CTID_DIB_ID = "Icons.Tools.Tabs.Style",
-				},
-				Motion = ControlPage {
-					CT_Priority = 0,
-					CTID_DIB_ID = "Icons.Tools.Tabs.Time",
-				},
-			},
 			Inputs = ordered() {
 				Nest1 = Input {
 					Value = 1,
