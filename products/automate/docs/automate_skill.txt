@@ -45,6 +45,12 @@
 ## Specification
 The following specifies the Fusion .setting specification for creating new Automate tools.
 
+ - [Automate Node Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_automate_node.txt)
+ - [Automate Spline Modifier Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_automate_spline.txt)
+ - [Automate Path Modifier Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_automate_path.txt)
+ - [Autosync Spline Modifier Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_autosync_spline.txt)
+ - [Autosync Path Modifier Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_autosync_path.txt)
+
 ### Timing/Easing User Inputs
  - MultiButtons DataType=`FuIDParam`
      - `Direction`
@@ -286,7 +292,7 @@ The following files document example use cases of extra features included in aut
 
  - `PizzaBlu.Automate.WordAnimation` (Word By Word Animation):  Similar to the follower modifier, but word by word.
      - [Word by Word Karaoke Animation](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_word_by_word_text.txt): Sample word-by-word karaoke-style write on effect using `PizzaBlu.Automate.WordAnimation`.
-     - [Word by Word Map](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_word_by_word_reference.txt): Lists many of the WordAnimation Modifier Inputs. All of the shading elements are present and have the same settings available as shading element 1.
+     - [Complete Word Animation Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_word_animation.txt): This file is 2000+ lines and contains a list of every WordAnimation Input.
      - Usage:
          - Only properties Modified with Automate, or otherwise keyframed, are enabled (SourceOp + Source).
          - Each property has 3 values:
@@ -299,6 +305,14 @@ The following files document example use cases of extra features included in aut
              - Words in this box are matched against `StlyedText` and use the `Emphasis` animation instead of the regular `In` animation.
              - Numbers in this box are treaded as word indices (starting at 1).
      - Note: This Modifier does not have 100% coverage of the Text+ node's settings.
+     - Inputs:
+         - `StlyedText`: Main Text Input
+         - `DelayMode` (`FuIDParam`)
+             - `Automatic`: Generates word timings based on the length of each wording using the `WordDelay` and `LetterDelay` settings. `WordDelay` is how long it takes to read one word, `LetterDelay` is how long it additionally takes per letter.
+             - `Keyframes`: Used to input word timing manually via `KeyframeDelay`
+         - `GlobalDelay`: Use GlobalDelay to offset the entire animation. When captioning, you may want to start the skip the first moments of the first words animation using this setting.
+         - `EditAnimation`: User interface selector to hide/show the `In`, `Out`, and `Emphasis` sections of the controls.
+         - `ShowAll`: Set to 1 when publishing controls from multiple shading elements to a Macro.
 
  - `PizzaBlu.Automate.Blank` (Blank): An empty node used for `CustomControls`.
 

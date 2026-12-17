@@ -1,0 +1,2698 @@
+# WordAnimation1 Inputs
+
+- `AdvancedNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `DelayMode`
+  - DataType: `FuID`
+  - InputControl: `MultiButtonIDControl`
+
+- `EditAnimation`
+  - DataType: `Number`
+  - InputControl: `MultiButtonControl`
+  - Default: `0`
+
+- `EditAnimationClone`
+  - DataType: `Number`
+  - InputControl: `MultiButtonControl`
+  - Default: `0`
+
+- `EmphasisAlpha1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisAlpha2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisAlpha3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisAlpha4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisAlpha5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisAlpha6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisAlpha7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisAlpha8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisBlue1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisBlue2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisBlue3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisBlue4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisBlue5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisBlue6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisBlue7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisBlue8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisCharacterAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisCharacterAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisCharacterAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisCharacterHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisCharacterOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisCharacterRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisCharacterSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisCharacterSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisCharacterSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisCharacterTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisCharacterWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisColorNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisColorNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisColorNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisColorNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisColorNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisColorNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisColorNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisColorNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisForceColor1`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceColor2`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceColor3`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceColor4`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceColor5`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceColor6`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceColor7`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceColor8`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceOther1`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceOther2`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceOther3`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceOther4`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceOther5`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceOther6`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceOther7`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceOther8`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceSize1`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceSize2`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceSize3`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceSize4`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceSize5`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceSize6`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceSize7`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisForceSize8`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisGlow1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisGlow2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisGlow3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisGlow4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisGlow5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisGlow6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisGlow7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisGlow8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisGreen1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisGreen2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisGreen3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisGreen4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisGreen5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisGreen6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisGreen7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisGreen8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisHeight1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisHeight2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisHeight3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisHeight4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisHeight5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisHeight6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisHeight7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisHeight8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisIntegrationsNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisIntegrationsNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisIntegrationsNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisIntegrationsNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisIntegrationsNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisIntegrationsNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisIntegrationsNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisIntegrationsNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisLineAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisLineAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisLineAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisLineHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisLineOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisLineRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisLineSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisLineSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisLineSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisLineTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisLineWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisOffset1`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisOffset2`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisOffset3`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisOffset4`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisOffset5`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisOffset6`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisOffset7`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisOffset8`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisOpacity1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisOpacity2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisOpacity3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisOpacity4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisOpacity5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisOpacity6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisOpacity7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisOpacity8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisPropertiesNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisPropertiesNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisPropertiesNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisPropertiesNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisPropertiesNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisPropertiesNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisPropertiesNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisPropertiesNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisRed1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisRed2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisRed3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisRed4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisRed5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisRed6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisRed7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisRed8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `EmphasisSignal1`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `1`
+
+- `EmphasisSignal2`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisSignal3`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisSignal4`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisSignal5`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisSignal6`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisSignal7`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisSignal8`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `EmphasisSize1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisSize2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisSize3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisSize4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisSize5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisSize6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisSize7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisSize8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisSizeNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSizeNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSizeNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSizeNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSizeNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSizeNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSizeNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSizeNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSoftness1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisSoftness2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisSoftness3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisSoftness4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisSoftness5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisSoftness6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisSoftness7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisSoftness8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `EmphasisSoftnessNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSoftnessNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSoftnessNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSoftnessNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSoftnessNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSoftnessNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSoftnessNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisSoftnessNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisWidth1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWidth2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWidth3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWidth4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWidth5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWidth6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWidth7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWidth8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWordAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisWordAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisWordAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `EmphasisWordHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWordOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `EmphasisWordRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisWordSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWordSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisWordSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `EmphasisWordTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `EmphasisWordWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `GlobalDelay`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `Help`
+  - DataType: `Number`
+  - InputControl: `LabelControl`
+  - Default: `0`
+
+- `HelpNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `KeyframeDelay`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `Keywords`
+  - DataType: `Text`
+  - InputControl: `TextEditControl`
+
+- `LetterDelay`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0.025`
+
+- `MainAlpha1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainAlpha2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainAlpha3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainAlpha4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainAlpha5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainAlpha6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainAlpha7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainAlpha8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainBlue1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainBlue2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainBlue3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainBlue4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainBlue5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainBlue6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainBlue7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainBlue8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainCharacterAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainCharacterAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainCharacterAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainCharacterHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainCharacterOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainCharacterRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainCharacterSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainCharacterSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainCharacterSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainCharacterTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainCharacterWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainColorNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainColorNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainColorNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainColorNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainColorNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainColorNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainColorNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainColorNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainForceColor1`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceColor2`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceColor3`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceColor4`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceColor5`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceColor6`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceColor7`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceColor8`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceOther1`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceOther2`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceOther3`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceOther4`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceOther5`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceOther6`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceOther7`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceOther8`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceSize1`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceSize2`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceSize3`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceSize4`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceSize5`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceSize6`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceSize7`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainForceSize8`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `MainGlow1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainGlow2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainGlow3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainGlow4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainGlow5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainGlow6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainGlow7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainGlow8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainGreen1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainGreen2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainGreen3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainGreen4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainGreen5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainGreen6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainGreen7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainGreen8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainHeight1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainHeight2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainHeight3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainHeight4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainHeight5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainHeight6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainHeight7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainHeight8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainLineAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainLineAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainLineAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainLineHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainLineOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainLineRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainLineSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainLineSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainLineSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainLineTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainLineWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainOffset1`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainOffset2`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainOffset3`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainOffset4`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainOffset5`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainOffset6`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainOffset7`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainOffset8`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainOpacity1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainOpacity2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainOpacity3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainOpacity4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainOpacity5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainOpacity6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainOpacity7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainOpacity8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainPropertiesNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainPropertiesNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainPropertiesNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainPropertiesNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainPropertiesNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainPropertiesNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainPropertiesNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainPropertiesNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainRed1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainRed2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainRed3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainRed4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainRed5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainRed6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainRed7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainRed8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `MainSize1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainSize2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainSize3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainSize4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainSize5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainSize6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainSize7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainSize8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainSizeNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSizeNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSizeNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSizeNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSizeNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSizeNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSizeNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSizeNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSoftness1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainSoftness2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainSoftness3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainSoftness4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainSoftness5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainSoftness6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainSoftness7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainSoftness8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `MainSoftnessNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSoftnessNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSoftnessNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSoftnessNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSoftnessNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSoftnessNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSoftnessNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainSoftnessNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainWidth1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWidth2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWidth3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWidth4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWidth5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWidth6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWidth7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWidth8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWordAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainWordAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainWordAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `MainWordHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWordOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `MainWordRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainWordSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWordSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainWordSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `MainWordTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `MainWordWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextAlpha1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextAlpha2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextAlpha3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextAlpha4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextAlpha5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextAlpha6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextAlpha7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextAlpha8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextBlue1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextBlue2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextBlue3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextBlue4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextBlue5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextBlue6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextBlue7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextBlue8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextCharacterAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextCharacterAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextCharacterAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextCharacterHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextCharacterOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextCharacterRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextCharacterSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextCharacterSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextCharacterSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextCharacterTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextCharacterWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextColorNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextColorNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextColorNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextColorNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextColorNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextColorNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextColorNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextColorNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextGlow1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextGlow2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextGlow3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextGlow4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextGlow5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextGlow6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextGlow7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextGlow8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextGreen1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextGreen2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextGreen3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextGreen4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextGreen5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextGreen6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextGreen7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextGreen8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextHeight1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextHeight2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextHeight3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextHeight4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextHeight5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextHeight6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextHeight7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextHeight8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextLineAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextLineAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextLineAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextLineHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextLineOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextLineRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextLineSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextLineSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextLineSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextLineTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextLineWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextOffset1`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextOffset2`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextOffset3`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextOffset4`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextOffset5`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextOffset6`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextOffset7`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextOffset8`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextOpacity1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextOpacity2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextOpacity3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextOpacity4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextOpacity5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextOpacity6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextOpacity7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextOpacity8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextPropertiesNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextPropertiesNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextPropertiesNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextPropertiesNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextPropertiesNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextPropertiesNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextPropertiesNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextPropertiesNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextRed1`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextRed2`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextRed3`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextRed4`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextRed5`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextRed6`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextRed7`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextRed8`
+  - DataType: `Number`
+  - InputControl: `ColorControl`
+  - Default: `1`
+
+- `NextSize1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextSize2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextSize3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextSize4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextSize5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextSize6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextSize7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextSize8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextSizeNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSizeNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSizeNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSizeNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSizeNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSizeNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSizeNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSizeNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSoftness1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextSoftness2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextSoftness3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextSoftness4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextSoftness5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextSoftness6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextSoftness7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextSoftness8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0`
+
+- `NextSoftnessNest1`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSoftnessNest2`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSoftnessNest3`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSoftnessNest4`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSoftnessNest5`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSoftnessNest6`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSoftnessNest7`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextSoftnessNest8`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextWidth1`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWidth2`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWidth3`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWidth4`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWidth5`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWidth6`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWidth7`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWidth8`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWordAngleX`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextWordAngleY`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextWordAngleZ`
+  - DataType: `Number`
+  - InputControl: `ScrewControl`
+  - Default: `0`
+
+- `NextWordHeight`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWordOffset`
+  - DataType: `Point`
+  - InputControl: `OffsetControl`
+  - Default: `(0, 0)`
+
+- `NextWordRotationNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextWordSize`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWordSizeNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextWordSpacing`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `NextWordTransformNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `NextWordWidth`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `1`
+
+- `SelectElement`
+  - DataType: `Number`
+  - InputControl: `MultiButtonControl`
+  - Default: `1`
+
+- `SelectTransform`
+  - DataType: `Number`
+  - InputControl: `ComboControl`
+  - Default: `1`
+
+- `ShowAll`
+  - DataType: `Number`
+  - InputControl: `CheckboxControl`
+  - Default: `0`
+
+- `StyledText`
+  - DataType: `Text`
+  - InputControl: `TextEditControl`
+
+- `TextNest`
+  - DataType: `Number`
+  - InputControl: `NestControl`
+  - Default: `1`
+
+- `WordDelay`
+  - DataType: `Number`
+  - InputControl: `SliderControl`
+  - Default: `0.1`
