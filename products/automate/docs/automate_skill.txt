@@ -46,61 +46,61 @@
 The following specifies the Fusion .setting specification for creating new Automate tools.
 
 ### Timing/Easing User Inputs
-- MultiButtons DataType=`FuIDParam`
-    - `Direction`
-        - Type: `FuIDParam`
-        - Options:
-            - `In`: Animates from `Start` to `Hold` after `RenderStart`
-            - `Out` Animates from `Hold` to `End` before `RenderEnd`
-            - `Both`: Animates from `Start` to `Hold` to `End`
+ - MultiButtons DataType=`FuIDParam`
+     - `Direction`
+         - Type: `FuIDParam`
+         - Options:
+             - `In`: Animates from `Start` to `Hold` after `RenderStart`
+             - `Out` Animates from `Hold` to `End` before `RenderEnd`
+             - `Both`: Animates from `Start` to `Hold` to `End`
 
-    - `Units`
-        - Type: `FuIDParam`
-        - Usage: Selects which units are in use for Duration & Delay
-        - Options:
-            - `Frames`
-            - `Seconds`
+     - `Units`
+         - Type: `FuIDParam`
+         - Usage: Selects which units are in use for Duration & Delay
+         - Options:
+             - `Frames`
+             - `Seconds`
 
-- Dropdowns DataType=`FuIDParam`
-    - `AutomationIn.Type`, `AutomationOut.Type`
-        - Usage: Selects which easing settings are in use for the In animation.
-        - Options:
-            - `Linear`: Hide all settings
-            - `Easing`: Show `EaseIn` and `EaseOut` settings
-            - `Custom`: Show `CustomIn` and `CustomOut` settings
+ - Dropdowns DataType=`FuIDParam`
+     - `AutomationIn.Type`, `AutomationOut.Type`
+         - Usage: Selects which easing settings are in use for the In animation.
+         - Options:
+             - `Linear`: Hide all settings
+             - `Easing`: Show `EaseIn` and `EaseOut` settings
+             - `Custom`: Show `CustomIn` and `CustomOut` settings
 
-    - `AutomationIn.EaseIn`, `AutomationIn.EaseOut`, `AutomationOut.EaseIn`, `AutomationOut.EaseOut`
-        - Usage: Selects the type of easing to applied to either the first or second half of the easing curve.
-		- Optional: Only set when in use.
-        - Options:
-            - `None`: Ignores this half. Example: In: `None`, Out: `Cubic` applies a standard `cubic-out` curve.
-            - `Linear`
-            - `Sine`
-            - `Quad`
-            - `Cubic`
-            - `Quart`
-            - `Quint`
-            - `Expo`
-            - `Circ`
-            - `Back`
-            - `Elastic`
-            - `Bounce`
+     - `AutomationIn.EaseIn`, `AutomationIn.EaseOut`, `AutomationOut.EaseIn`, `AutomationOut.EaseOut`
+         - Usage: Selects the type of easing to applied to either the first or second half of the easing curve.
+	    	- Optional: Only set when in use.
+         - Options:
+             - `None`: Ignores this half. Example: In: `None`, Out: `Cubic` applies a standard `cubic-out` curve.
+             - `Linear`
+             - `Sine`
+             - `Quad`
+             - `Cubic`
+             - `Quart`
+             - `Quint`
+             - `Expo`
+             - `Circ`
+             - `Back`
+             - `Elastic`
+             - `Bounce`
 
-- Sliders DataType=`Number`
-    - `DurationFramesIn`, `DurationFramesOut`
-        - Usage: Selects the duration of the In or Out transition in frames
-    - `DurationSecondsIn`, `DurationSecondsOut`
-        - Usage: Selects the duration of the In or Out transition in seconds
-    - `DelayFramesIn`, `DelayFramesOut`
-        - Usage: Selects the delay of the In and Out transitions in frames. A positive `DelayFramesOut` of 5 frames indicates the transition should end 5 frames before RenderEnd.
-    - `DelaySecondsIn`, `DelaySecondsOut`
-        - Usage: Selects the delay of the In and Out transitions in seconds. A positive `DelaySecondsOut` of 1 second indicates the transition should end 1 second before RenderEnd.
+ - Sliders DataType=`Number`
+     - `DurationFramesIn`, `DurationFramesOut`
+         - Usage: Selects the duration of the In or Out transition in frames
+     - `DurationSecondsIn`, `DurationSecondsOut`
+         - Usage: Selects the duration of the In or Out transition in seconds
+     - `DelayFramesIn`, `DelayFramesOut`
+         - Usage: Selects the delay of the In and Out transitions in frames. A positive `DelayFramesOut` of 5 frames indicates the transition should end 5 frames before RenderEnd.
+     - `DelaySecondsIn`, `DelaySecondsOut`
+         - Usage: Selects the delay of the In and Out transitions in seconds. A positive `DelaySecondsOut` of 1 second indicates the transition should end 1 second before RenderEnd.
 
  - Splines DataType=`Special`
-    - `AutomationIn.CustomIn`, `AutomationIn.CustomOut`
-    - `AutomationOut.CustomIn`, `AutomationOut.CustomOut`
-    - These should be connected to the `Value` Output of a `LUTBezier` Modifier containing the spline data.
-	- REQUIRED: If these Inputs are not connected to a `LUTBezier` the render will fail.
+     - `AutomationIn.CustomIn`, `AutomationIn.CustomOut`
+     - `AutomationOut.CustomIn`, `AutomationOut.CustomOut`
+     - These should be connected to the `Value` Output of a `LUTBezier` Modifier containing the spline data.
+     - REQUIRED: If these Inputs are not connected to a `LUTBezier` the render will fail.
 
 ### Sample LUTBezier
 
@@ -243,12 +243,13 @@ Separator1 = Input {
  - Users may not know that properties modified with Automate are still adjustable so you might need to explain this when creating macros that rely on this.
  - Make sure control pages make sense. Avoid putting only a few small controls on their own page.
  - If you are unable to access documentation files, consider listing the full URLs and asking the user to paste them back into confirm permission.
- - Make sure to review all the Basic Sample Settings.
  - Refer to the `Flow Grid`, `GroupOperator Grid` and `Tight Grid` samples for node layout. Nodes should be snapped to the Fusion-grid like they are in those samples.
+ - Make sure to review all the Basic Sample Settings.
  - Prefer `GroupOperator` over `MacroOperator` in most situations.
  - When using text, consider publishing settings from multiple relevant shader elements.
+ - Be sure to review the available Extra Samples to see if any of them could improve the quality of the result.
 
-## Basic Sample Settings (small files, <500 lines)
+## Basic Sample Settings (small files, <500 lines each)
  - [Basic Text+](https://pizzablufx.com/products/automate/docs/robot_samples/automate_text_plus.txt): In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
  - [Autosync](https://pizzablufx.com/products/automate/docs/robot_samples/automate_autosync.txt): In this sample an EllipseMask is animated in using Automate + Autosync. The Automate Node provides easy access to the timing/easing of the controls. The Autosync modifiers connect the level and center properties of the EllipseMask to the animation.
  - [Custom Spline](https://pizzablufx.com/products/automate/docs/robot_samples/automate_custom_spline.txt): This example shows an Automate Node with the Spline Editor UI enabled.
@@ -259,5 +260,66 @@ Separator1 = Input {
  - [Tight Grid](https://pizzablufx.com/products/automate/docs/robot_samples/automate_tight_grid.txt): This is a staggered grid, nodes should never be packed tighter than this.
 
 ## Advanced Sample Settings (larger files, 500+ lines)
- - [Word by Word Karaoke Animation](https://pizzablufx.com/products/automate/docs/robot_samples/automate_word_by_word_text.txt): Sample word-by-word karaoke-style write on effect
+ - [Word by Word Karaoke Animation](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_word_by_word_text.txt): Sample word-by-word karaoke-style write on effect using `PizzaBlu.Automate.WordAnimation`.
  - [Image Flyby Animation](https://pizzablufx.com/products/automate/docs/robot_samples/automate_flyby.txt): Sample Fly In/Out Animation with Image Input
+
+## Extra Features:
+
+The following files document example use cases of extra features included in automate allowing developers to create better performing tools with better controls:
+
+ - `PizzaBlu.Automate.WordAnimation` (Word By Word Animation):  Similar to the follower modifier, but word by word.
+     - [Word by Word Karaoke Animation](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_word_by_word_text.txt): Sample word-by-word karaoke-style write on effect using `PizzaBlu.Automate.WordAnimation`.
+     - [Word by Word Map](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_word_by_word_reference.txt): Lists many of the WordAnimation Modifier Inputs. All of the shading elements are present and have the same settings available as shading element 1.
+     - Usage:
+         - Only properties Modified with Automate, or otherwise keyframed, are enabled.
+         - Each property has 3 values:
+             - `In` An in animation for the word, starting on frame 0.
+             - `Next` (called Out in the UI) An animation playing while the next words `In` animation plays.
+             - `Emphasis`: An animation replacing `In` for words selected as emphasis using `Keywords`.
+             - `In` and `Next` usually combine multiplicatively, so you may want to animate `In` from 0 to 30 and `Next` from 1 to 0.
+                 - Angles combine additively.
+         - `Keywords` space-seperated:
+             - Words in this box are matched against `StlyedText` and use the `Emphasis` animation instead of the regular `In` animation.
+             - Numbers in this box are treaded as word indices (starting at 1).
+     - Note: This Modifier does not have 100% coverage of the Text+ node's settings.
+
+ - `PizzaBlu.Automate.Blank` (Blank): An empty node used for `CustomControls`.
+
+ - `PizzaBlu.Automate.Derivative` (Derivative): A descrite finite derivative of a `Number` Input.
+ 
+ - `PizzaBlu.Automate.VectorDerivative` (Direction): A descrite finite derivative of the XY position of a `Point` Input. Angle and Magnitude Outputs.
+    - [Directional Blur](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_directional_blur.txt): The built-in motion blur checkbox can perform quite slowly, in situations with simple motion a higher-quality, faster motion blur can be created.
+ 
+ - `PizzaBlu.Automate.QuadraticArc` (QuadraticArc): Transforms from a Number t[0-1] Input to an A->B->A arc where A and B are selected using Low and High Number Inputs.
+    - [Squish During Motion](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_quadratic_arc.txt): In this example, the text squishes while it moves from point A to B. This is done by modifying the character height with the QuadraticArc Modifier.
+ 
+ - `PizzaBlu.Automate.Time` (Playhead): Get info about the current frame number and convert between units of time.
+     - [Slide](https://pizzablufx.com/products/automate/docs/robot_samples_addons/addon_slide.txt): An ellipse that slides forever using the current time in seconds. Using seconds is helpful because it will work correctly on any framerate.
+     - Inputs:
+     - `Source` (`FuIDParam`)
+         - `Playhead` use the current frame being rendered
+         - `Frames`: Enable and use the "Custom (Frames)" screw Input
+         - `Seconds`: Enable and use the "Custom (Seconds)" screw Input
+     - `CustomFrames` (`Number`): Screw Input frames source
+     - `CustomSeconds` (`Number): Screw Input seconds source
+     - `Start` (`FuIDParam`)
+         - `Render`: Use the `Render` range
+         - `Glboal`: Use the `Global In/Out` range
+         - `Zero`: Start at frame zero
+     - `Unit` (`FuIDParam`)
+         - `Frames`: Output in Frames
+         - `Seconds`: Output in Seconds
+     - `Offset` (`Number`): Output offset
+     - `Speed` (`Number`): Output scalar
+     - `DomainLow` (`Number`): Input domain
+     - `DomainHigh` (`Number`)
+     - `RangeLow` (`Number`): Output range (domain low -> range low, domain high -> range high)
+     - `RangeHigh` (`Number`)
+     - `Clamp` (`Number` - checkbox): clamp to domain
+         - `0`: disabled
+         - `1`: enabled
+     - `Loop` (`Nubmer` - Checkbox)
+         - `0`: disabled
+         - `1`: enabled
+     - `Every` (`Number`)
+         - Usage: Loop period
