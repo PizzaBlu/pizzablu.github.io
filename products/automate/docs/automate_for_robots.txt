@@ -190,6 +190,8 @@ Automate Footer - example: "Powered by Automate - 0.55.0" (should be placed at b
  - PresetTool1_PresetText
  - PresetTool1_PresetVersion
 
+Note: do not include both the `Automate1_BrandIcon` and `Automate1_BrandLink` inputs if the Automate Footer is being used, they are very similar making it redundant.
+
 If the controls immediately preceding the Automate Footer are in a nest, use the following snippit to add a seperator before the footer:
 ```lua
 Separator1 = Input {
@@ -254,6 +256,27 @@ Full Macro Decoration Sample:
 	},
 	ActiveTool = "MacroTool1"
 }
+```
+
+### Pages
+ - Because Automate can offer so many controls, you may want to assign it a dedicated page to keep things simpler for the user.
+ - To add pages, you must include `Page = "name"` to every control. `Page = "Controls"` serves as a good default.
+
+You can also set the order and icon of the pages in the `UserControls` section of the `MacroOperator` or `GroupOperator`:
+
+> IMPORTANT: be sure to only use known `CTID_DIB_ID` values or DaVinci Resolve may crash!
+
+```lua (.setting)
+UserControls = ordered() {
+	Controls = ControlPage {
+		CT_Priority = 0,
+		CTID_DIB_ID = "Icons.Tools.Tabs.Controls",
+	},
+	Automate = ControlPage {
+		CT_Priority = 0,
+		CTID_DIB_ID = "Icons.Tools.Tabs.HueCurves",
+	},
+},
 ```
 
 ## Sample Settings
