@@ -101,6 +101,24 @@ The following specifies the Fusion .setting specification for creating new Autom
     - These should be connected to the `Value` Output of a `LUTBezier` Modifier containing the spline data.
 	- REQUIRED: If these Inputs are not connected to a `LUTBezier` the render will fail.
 
+### Sample LUTBezier
+
+> Naming convention: <ToolName>Custom[In|Out]
+
+```lua
+Automate1LookupOut = LUTBezier {
+	KeyColorSplines = {
+		[0] = {
+			[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
+			[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
+		}
+	},
+	SplineColor = { Red = 0, Green = 0, Blue = 0 },
+	CtrlWZoom = false,
+	NameSet = true,
+}
+```
+
 ### Value User Inputs (only present on Automate/Autosync Modifiers)
 
 > The DataType of these inputs depends on the variant of the modifier they are on. Point variants will have Point inputs, Number varaints will have number inputs. The User Control type (InputControl) selected for the ui depends on the tool the modifier is connected to.
@@ -143,7 +161,6 @@ The following specifies the Fusion .setting specification for creating new Autom
 Use the following Inputs snippit sample when publishing Automates controls to a Macro. Note that many of Automates controls use special formatting and must be added/removed in groups to preserve the ui layout.
 
 ```lua (.setting)
-
 	Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction" },
 
 	Automate1_Time = InstanceInput { SourceOp = "Automate1", Source = "Time" },
@@ -190,6 +207,8 @@ Automate Footer - example: "Powered by Automate - 0.55.0" (should be placed at b
  - PresetTool1_PresetText
  - PresetTool1_PresetVersion
 
+Notes:
+ - REQUIRED: [Full Macro Decoration Sample](https://pizzablufx.com/products/automate/docs/robot_samples/automate_autosync.setting)
  - Do not include both the `Automate1_BrandIcon` and `Automate1_BrandLink` inputs if the Automate Footer is being used, they are very similar making it redundant.
  - If the Automate controls are on their own page, you should put the PresetTool Footer on the main page and the `Automate1_BrandIcon` and `Automate1_BrandLink` Inputs on the Automate page.
  - If the controls immediately preceding the Automate Footer are not in a nest, use the following snippit to add a separator before the footer to visually seperate them:
@@ -200,417 +219,26 @@ Separator1 = Input {
 },
 ```
 
-Full Macro Decoration Sample:
-
-```lua (.setting)
-{
-	Tools = ordered() {
-		MacroTool1 = MacroOperator {
-			CtrlWZoom = false,
-			Inputs = ordered() {
-				PresetTool1_PresetUpdateText = InstanceInput {
-					SourceOp = "PresetTool1",
-					Source = "PresetUpdateText",
-					Page = "Controls",
-					Width = -1,
-					Default = 0,
-				},
-				PresetTool1_PresetUpdateButton = InstanceInput {
-					SourceOp = "PresetTool1",
-					Source = "PresetUpdateButton",
-					Default = 0,
-				},
-				PresetTool1_PresetUpdateSeparator = InstanceInput {
-					SourceOp = "PresetTool1",
-					Source = "PresetUpdateSeparator",
-				},
-				PresetTool1_PresetIcons = InstanceInput {
-					SourceOp = "PresetTool1",
-					Source = "PresetIcons",
-					Default = 0,
-				},
-				PresetTool1_PresetText = InstanceInput {
-					SourceOp = "PresetTool1",
-					Source = "PresetText",
-					Width = -1,
-				},
-				PresetTool1_PresetVersion = InstanceInput {
-					SourceOp = "PresetTool1",
-					Source = "PresetVersion",
-				},
-			},
-			ViewInfo = GroupInfo { Pos = { 0, 0 } },
-			Tools = ordered() {
-				PresetTool1 = PizzaBlu.Automate.PresetTool {
-					PluginInfo = {
-						Version = "0.0.0",
-						Release = 0,
-						API = 0
-					},
-					CtrlWZoom = false,
-					CtrlWShown = false,
-					ViewInfo = OperatorInfo { Pos = { 440, 49.5 } },
-				}
-			},
-		}
-	},
-	ActiveTool = "MacroTool1"
-}
-```
-
 ### Pages
  - Because Automate can offer so many controls, you may want to assign it a dedicated page to keep things simpler for the user.
  - To add pages, you must include `Page = "name"` to every control. `Page = "Controls"` serves as a good default.
 
+## Troubleshooting & Tips
+ - Make sure to never include invalid characters, stick to normal ascii characters outside of strings.
+ - Consider creating a GroupOperator with the important controls published.
+ - Avoid including a MediaOut node.
+ - Text+ nodes should have UseFrameFormatSettings enabled (`UseFrameFormatSettings = Input {Value = 1}`).
+ - In order for a .settings file to be valid, it must be valid Lua code (given the special constructors and context).
+ - Automate Nodes should always go at the top of the flow, usually the top left.
+ - Modifiers should never have a `ViewInfo` property.
+ - The fonts `Montserrat`(geometric sans-serif typeface) and `Valley Sans`(warm, variable humanist/grotesque sans-serif typeface) are included with Automate and should usually be available.
+ - The font `Open Sans` is present in all DaVinci Resolve installs and serves as the default font.
+ - You may use other fonts that the user has installed.
+ - If a property, like `FontSize` is modified with Automate or Autosync you can still adjust the `FontSize` slider. When the playhead is on the first frame you will edit the `Start` value, during the Hold Period you will edit the `Hold` Value.
+ - Users may not know that properties modified with Automate are still adjustable so you might need to explain this when creating macros that rely on this.
+
 ## Sample Settings
-
-### Basic Text+
-
-> In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
-
-```lua (.setting)
-{
-	Tools = ordered() {
-		Text1 = TextPlus {
-			CtrlWZoom = false,
-			Inputs = {
-				StyledText = Input { Value = "Hello World", },
-				Size = Input {
-					SourceOp = "Automate1",
-					Source = "Value",
-				},
-			},
-			ViewInfo = OperatorInfo { Pos = { 385, 49.5 } },
-			Version = 1
-		},
-		Automate1 = PizzaBlu.Automate.Spline {
-			SmartCache = true,
-			PluginInfo = {
-				Version = "0.55.0",
-				Release = 15,
-				API = 1
-			},
-			CtrlWZoom = false,
-			Inputs = {
-				Start = Input { Value = 0, },
-				Hold = Input { Value = 0.08, },
-				End = Input { Value = 0, },
-				Units = Input { Value = FuID { "Seconds" }, },
-				DurationFramesIn = Input { Value = 30, },
-				DurationFramesOut = Input { Value = 60, },
-				DurationSecondsIn = Input { Value = 0.5, },
-				DurationSecondsOut = Input { Value = 1, },
-				DelayFramesIn = Input { Value = 0, },
-				DelayFramesOut = Input { Value = 0, },
-				DelaySecondsIn = Input { Value = 0, },
-				DelaySecondsOut = Input { Value = 0, },
-				["AutomationIn.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationIn.EaseIn"] = Input { Value = FuID { "None" }, },
-				["AutomationIn.EaseOut"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationIn.CustomIn"] = Input {
-					SourceOp = "Automate1LookupIn",
-					Source = "Value",
-				},
-				["AutomationOut.Nest"] = Input { Value = 0, },
-				["AutomationOut.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationOut.EaseIn"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationOut.EaseOut"] = Input { Value = FuID { "None" }, },
-				["AutomationOut.CustomOut"] = Input {
-					SourceOp = "Automate1LookupOut",
-					Source = "Value",
-				}
-			},
-		},
-		Automate1LookupIn = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
-					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
-				}
-			},
-			SplineColor = { Red = 0, Green = 0, Blue = 0 },
-			CtrlWZoom = false,
-			NameSet = true,
-		},
-		Automate1LookupOut = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
-					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
-				}
-			},
-			SplineColor = { Red = 0, Green = 0, Blue = 0 },
-			CtrlWZoom = false,
-			NameSet = true,
-		}
-	},
-	ActiveTool = "Text1"
-}
-```
-
-### Automate Node + Autosync Modifiers
-
-> In this sample an EllipseMask is animated in using Automate + Autosync.
-> The Automate Node provides easy access to the timing/easing of the controls.
-> The Autosync modifiers connect the level and center properties of the EllipseMask to the animation.
-
-```lua (.setting)
-{
-	Tools = ordered() {
-		Ellipse1 = EllipseMask {
-			Inputs = {
-				Level = Input {
-					SourceOp = "Autosync1",
-					Source = "Value",
-				},
-				Filter = Input { Value = FuID { "Fast Gaussian" }, },
-				MaskWidth = Input { Value = 1920, },
-				MaskHeight = Input { Value = 1080, },
-				PixelAspect = Input { Value = { 1, 1 }, },
-				ClippingMode = Input { Value = FuID { "None" }, },
-				Center = Input {
-					SourceOp = "Autosync2",
-					Source = "Value",
-				},
-				Width = Input { Value = 0.1, },
-				Height = Input { Value = 0.1, }
-			},
-			ViewInfo = OperatorInfo { Pos = { 110, 49.5 } },
-		},
-		Autosync1 = PizzaBlu.Autosync.Spline {
-			SmartCache = true,
-			PluginInfo = {
-				Version = "0.55.0",
-				Release = 15,
-				API = 1
-			},
-			Inputs = {
-				SyncSource = Input {
-					SourceOp = "Drop_In_Animation",
-					Source = "Sync",
-				},
-				Start = Input { Value = 0, },
-				Hold = Input { Value = 1, },
-				End = Input { Value = 0, },
-				["AutomationIn.Nest"] = Input { Value = 0, },
-				["AutomationIn.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationIn.EaseIn"] = Input { Value = FuID { "None" }, },
-				["AutomationIn.EaseOut"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationIn.CustomIn"] = Input {
-					SourceOp = "Autosync1LookupIn",
-					Source = "Value",
-				},
-				["AutomationOut.Nest"] = Input { Value = 0, },
-				["AutomationOut.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationOut.EaseIn"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationOut.EaseOut"] = Input { Value = FuID { "None" }, },
-				["AutomationOut.CustomOut"] = Input {
-					SourceOp = "Autosync1LookupOut",
-					Source = "Value",
-				}
-			},
-		},
-		Autosync1LookupIn = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
-					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
-				}
-			},
-			SplineColor = { Red = 0, Green = 0, Blue = 0 },
-			NameSet = true,
-		},
-		Autosync1LookupOut = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
-					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
-				}
-			},
-			SplineColor = { Red = 0, Green = 0, Blue = 0 },
-			NameSet = true,
-		},
-		Autosync2 = PizzaBlu.Autosync.Path {
-			SmartCache = true,
-			PluginInfo = {
-				Version = "0.55.0",
-				Release = 15,
-				API = 1
-			},
-			CtrlWZoom = false,
-			Inputs = {
-				SyncSource = Input {
-					SourceOp = "Drop_In_Animation",
-					Source = "Sync",
-				},
-				Start = Input { Value = { 0.5, 0.856643356643357 }, },
-				Hold = Input { Value = { 0.5, 0.5 }, },
-				End = Input { Value = { 0.5, 0.5 }, },
-				["AutomationIn.Nest"] = Input { Value = 0, },
-				["AutomationIn.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationIn.EaseIn"] = Input { Value = FuID { "None" }, },
-				["AutomationIn.EaseOut"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationIn.CustomIn"] = Input {
-					SourceOp = "Autosync2LookupIn1",
-					Source = "Value",
-				},
-				["AutomationOut.Nest"] = Input { Value = 0, },
-				["AutomationOut.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationOut.EaseIn"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationOut.EaseOut"] = Input { Value = FuID { "None" }, },
-				["AutomationOut.CustomOut"] = Input {
-					SourceOp = "Autosync2LookupOut1",
-					Source = "Value",
-				}
-			},
-		},
-		Autosync2LookupIn1 = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
-					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
-				}
-			},
-			SplineColor = { Red = 0, Green = 0, Blue = 0 },
-			NameSet = true,
-		},
-		Autosync2LookupOut1 = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
-					[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
-				}
-			},
-			SplineColor = { Red = 0, Green = 0, Blue = 0 },
-			NameSet = true,
-		},
-		Drop_In_Animation = PizzaBlu.Automate.Source {
-			SmartCache = true,
-			PluginInfo = {
-				Version = "0.55.0",
-				Release = 15,
-				API = 1
-			},
-			CtrlWZoom = false,
-			NameSet = true,
-			Inputs = {
-				Units = Input { Value = FuID { "Frames" }, },
-				DurationFramesIn = Input { Value = 60, },
-				DurationFramesOut = Input { Value = 60, },
-				DurationSecondsIn = Input { Value = 1, },
-				DurationSecondsOut = Input { Value = 1, },
-				DelayFramesIn = Input { Value = 0, },
-				DelayFramesOut = Input { Value = 0, },
-				DelaySecondsIn = Input { Value = 0, },
-				DelaySecondsOut = Input { Value = 0, },
-				["AutomationIn.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationIn.EaseIn"] = Input { Value = FuID { "None" }, },
-				["AutomationIn.EaseOut"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationIn.CustomIn"] = Input {
-					SourceOp = "Drop_In_AnimationCustomIn",
-					Source = "Value",
-				},
-				["AutomationOut.Nest"] = Input { Value = 0, },
-				["AutomationOut.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationOut.EaseIn"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationOut.EaseOut"] = Input { Value = FuID { "None" }, },
-				["AutomationOut.CustomOut"] = Input {
-					SourceOp = "Drop_In_AnimationLookupOut",
-					Source = "Value",
-				}
-			},
-			ViewInfo = OperatorInfo { Pos = { 110, 16.5 } },
-		},
-		Drop_In_AnimationCustomIn = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.66, 0 } },
-					[1] = { 1, LH = { 0.33, 1 } }
-				}
-			},
-			SplineColor = { Red = 96, Green = 128, Blue = 255 },
-			NameSet = true,
-		},
-		Drop_In_AnimationLookupOut = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.66, 0 } },
-					[1] = { 1, LH = { 0.33, 1 } }
-				}
-			},
-			SplineColor = { Red = 96, Green = 128, Blue = 255 },
-			CtrlWZoom = false,
-			NameSet = true,
-		}
-	}
-}
-```
-
-
-### Custom Spline
-
-> This example shows an Automate Node with the Spline Editor UI enabled
-
-```lua (.setting)
-{
-	Tools = ordered() {
-		Automate1 = PizzaBlu.Automate.Source {
-			SmartCache = true,
-			PluginInfo = {
-				Version = "0.55.0",
-				Release = 15,
-				API = 1
-			},
-			CtrlWZoom = false,
-			Inputs = {
-				Units = Input { Value = FuID { "Frames" }, },
-				DurationFramesIn = Input { Value = 60, },
-				DurationFramesOut = Input { Value = 60, },
-				DurationSecondsIn = Input { Value = 1, },
-				DurationSecondsOut = Input { Value = 1, },
-				DelayFramesIn = Input { Value = 0, },
-				DelayFramesOut = Input { Value = 0, },
-				DelaySecondsIn = Input { Value = 0, },
-				DelaySecondsOut = Input { Value = 0, },
-				["AutomationIn.Type"] = Input { Value = FuID { "Custom" }, },
-				["AutomationIn.EaseIn"] = Input { Value = FuID { "None" }, },
-				["AutomationIn.EaseOut"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationIn.CustomIn"] = Input {
-					SourceOp = "Automate1CustomIn",
-					Source = "Value",
-				},
-				["AutomationOut.Nest"] = Input { Value = 0, },
-				["AutomationOut.Type"] = Input { Value = FuID { "Easing" }, },
-				["AutomationOut.EaseIn"] = Input { Value = FuID { "Cubic" }, },
-				["AutomationOut.EaseOut"] = Input { Value = FuID { "None" }, },
-				["AutomationOut.CustomOut"] = Input {
-					SourceOp = "Automate1LookupOut",
-					Source = "Value",
-				}
-			},
-			ViewInfo = OperatorInfo { Pos = { 110, 16.5 } },
-		},
-		Automate1CustomIn = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.66, 0 } },
-					[1] = { 1, LH = { 0.33, 1 } }
-				}
-			},
-			SplineColor = { Red = 96, Green = 128, Blue = 255 },
-			NameSet = true,
-		},
-		Automate1LookupOut = LUTBezier {
-			KeyColorSplines = {
-				[0] = {
-					[0] = { 0, RH = { 0.66, 0 } },
-					[1] = { 1, LH = { 0.33, 1 } }
-				}
-			},
-			SplineColor = { Red = 96, Green = 128, Blue = 255 },
-			CtrlWZoom = false,
-			NameSet = true,
-		}
-	}
-}
-```
+ - [Basic Text+](https://pizzablufx.com/products/automate/docs/robot_samples/automate_text_plus.setting): In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
+ - [Autosync](https://pizzablufx.com/products/automate/docs/robot_samples/automate_autosync.setting): In this sample an EllipseMask is animated in using Automate + Autosync. The Automate Node provides easy access to the timing/easing of the controls. The Autosync modifiers connect the level and center properties of the EllipseMask to the animation.
+ - [Custom Spline](https://pizzablufx.com/products/automate/docs/robot_samples/automate_custom_spline.setting): This example shows an Automate Node with the Spline Editor UI enabled.
+ - [Basic Macro](https://pizzablufx.com/products/automate/docs/robot_samples/automate_basic_macro.setting): This example shows a full Automate based Macro. The Autosync/Automate Start/End/Hold values do not need to be visable here because the FontSize property is exposed and the Automate values will be editable using that.
