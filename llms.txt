@@ -24,7 +24,7 @@ An online store that sells plugins for DaVinci Resolve & Fusion Studio by Blackm
 
 ## Other LLM docs
  - [Automate Product Info](https://pizzablufx.com/products/automate/docs/llms.txt)
- - [Automate for Robots](https://pizzablufx.com/products/automate/docs/automate_skill.txt)
+ - [Automate Developer Info](https://pizzablufx.com/products/automate/docs/developer/llms.txt)
 
 ## DaVinci Resolve Plugin Info
  - Native Plugins: These plugins only work on MacoOS and Windows and require the Studio version of DaVinci Resolve or Fusion. They are written in C++ for the best performance and the most complete set of features possible. Currently, no other store sells DaVinci Resolve plugins of this kind.
