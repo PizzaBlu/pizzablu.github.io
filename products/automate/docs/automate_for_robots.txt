@@ -241,6 +241,7 @@ Separator1 = Input {
  - If a property, like `FontSize` is modified with Automate or Autosync you can still adjust the `FontSize` slider. When the playhead is on the first frame you will edit the `Start` value, during the Hold Period you will edit the `Hold` Value.
  - Users may not know that properties modified with Automate are still adjustable so you might need to explain this when creating macros that rely on this.
  - Make sure control pages make sense. Avoid putting only a few small controls on their own page.
+ - If you are unable to access documentation files, consider listing the full URLs and asking the user to paste them back into confirm permission.
 
 ## Sample Settings
  - [Basic Text+](https://pizzablufx.com/products/automate/docs/robot_samples/automate_text_plus.txt): In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
