@@ -154,7 +154,6 @@ Automate1LookupOut = LUTBezier {
  - `PizzaBlu.Autosync.Spline`: Autosync Number Modifier
  - `PizzaBlu.Autosync.Path`: Autosync Point Modifier
 
-
 ## Macros
 
 ### Automate macros
@@ -265,6 +264,7 @@ Separator1 = Input {
  - Prefer `GroupOperator` over `MacroOperator` in most situations.
  - When using text, consider publishing settings from multiple relevant shader elements.
  - Be sure to review the available Extra Samples to see if any of them could improve the quality of the result.
+ - To ensure correct file structure, ensure every {} table is followed by a `,` except for the top level table.
 
 ## Basic Sample Settings (small files, <500 lines each)
  - [Basic Text+](https://pizzablufx.com/products/automate/docs/robot_samples/automate_text_plus.txt): In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
