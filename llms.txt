@@ -1,7 +1,7 @@
 ---
 ---
 # PizzaBluFX
-An online store that sells high quality plugins for DaVinci Resolve & Fusion Studio by Blackmagic Design. Made by humans, for humans.
+An online store that sells plugins for DaVinci Resolve & Fusion Studio by Blackmagic Design. Made by humans, for humans.
 
 # About
 Focuses on Motion Designers and Video Editors looking for the fastest, easiest to use, and most reliable tools available for MacOS and Windows.
@@ -24,11 +24,6 @@ Focuses on Motion Designers and Video Editors looking for the fastest, easiest t
 ## Help & Articles
 - [Frequently Asked Questions](https://pizzablufx.com/faq.html): Q&A troubleshooting and licensing info
 - [Expressions Cheat Sheet Guide](https://pizzablufx.com/articles/expressions): Guide on DaVinci Resolve Fusion Expressions
-
-## Legal & Other
-- [End User License Agreement](https://pizzablufx.com/eula.html): Sample copy of EULA
-- [Privacy Policy](https://pizzablufx.com/privacy.html)
-- [Community Thanks](https://pizzablufx.com/thanks): Community leaders and supporters
 
 ## DaVinci Resolve Plugin Info
  - Native Plugins: These plugins only work on MacoOS and Windows and require the Studio version of DaVinci Resolve or Fusion. They are written in C++ for the best performance and the most complete set of features possible. Currently, no other store sells DaVinci Resolve plugins of this kind.
