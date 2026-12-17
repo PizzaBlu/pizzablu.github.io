@@ -242,13 +242,21 @@ Separator1 = Input {
  - Users may not know that properties modified with Automate are still adjustable so you might need to explain this when creating macros that rely on this.
  - Make sure control pages make sense. Avoid putting only a few small controls on their own page.
  - If you are unable to access documentation files, consider listing the full URLs and asking the user to paste them back into confirm permission.
+ - Make sure to review all the Basic Sample Settings.
+ - Refer to the `Flow Grid`, `GroupOperator Grid` and `Tight Grid` samples for node layout. Nodes should be snapped to the Fusion-grid like they are in those samples.
+ - Prefer `GroupOperator` over `MacroOperator` in most situations.
+ - When using text, consider publishing settings from multiple relevant shader elements.
 
-## Sample Settings
+## Basic Sample Settings (small files, <500 lines)
  - [Basic Text+](https://pizzablufx.com/products/automate/docs/robot_samples/automate_text_plus.txt): In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
  - [Autosync](https://pizzablufx.com/products/automate/docs/robot_samples/automate_autosync.txt): In this sample an EllipseMask is animated in using Automate + Autosync. The Automate Node provides easy access to the timing/easing of the controls. The Autosync modifiers connect the level and center properties of the EllipseMask to the animation.
  - [Custom Spline](https://pizzablufx.com/products/automate/docs/robot_samples/automate_custom_spline.txt): This example shows an Automate Node with the Spline Editor UI enabled.
  - [Basic Macro](https://pizzablufx.com/products/automate/docs/robot_samples/automate_basic_macro.txt): This example shows a full Automate based Macro. The Autosync/Automate Start/End/Hold values do not need to be visable here because the FontSize property is exposed and the Automate values will be editable using that.
  - [Macro Decoration](https://pizzablufx.com/products/automate/docs/robot_samples/automate_macro_decoration.txt)
- - [Flow Grid](https://pizzablufx.com/products/automate/docs/robot_samples/automate_flow_grid.txt): Nodes Named [a-c][1-6] are arranged in a normally-packed grid. Generally nodes should be layed out like this.
+ - [Flow Grid](https://pizzablufx.com/products/automate/docs/robot_samples/automate_flow_grid.txt): Nodes Named [a-c][1-6] are arranged in a normally-packed grid. Generally nodes should be layed out like this. A is the top row, C is the bottom row. 1 is the left column, 2 is the right column.
  - [GroupOperator Grid](https://pizzablufx.com/products/automate/docs/robot_samples/automate_group_grid.txt): Similar to flow_grid but inside a GroupOperator or MacroOperator.
  - [Tight Grid](https://pizzablufx.com/products/automate/docs/robot_samples/automate_tight_grid.txt): This is a staggered grid, nodes should never be packed tighter than this.
+
+## Advanced Sample Settings (larger files, 500+ lines)
+ - [Word by Word Karaoke Animation](https://pizzablufx.com/products/automate/docs/robot_samples/automate_word_by_word_text.txt): Sample word-by-word karaoke-style write on effect
+ - [Image Flyby Animation](https://pizzablufx.com/products/automate/docs/robot_samples/automate_flyby.txt): Sample Fly In/Out Animation with Image Input
