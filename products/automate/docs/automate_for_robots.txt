@@ -190,9 +190,9 @@ Automate Footer - example: "Powered by Automate - 0.55.0" (should be placed at b
  - PresetTool1_PresetText
  - PresetTool1_PresetVersion
 
-Note: do not include both the `Automate1_BrandIcon` and `Automate1_BrandLink` inputs if the Automate Footer is being used, they are very similar making it redundant.
-
-If the controls immediately preceding the Automate Footer are in a nest, use the following snippit to add a seperator before the footer:
+ - Do not include both the `Automate1_BrandIcon` and `Automate1_BrandLink` inputs if the Automate Footer is being used, they are very similar making it redundant.
+ - If the Automate controls are on their own page, you should put the PresetTool Footer on the main page and the `Automate1_BrandIcon` and `Automate1_BrandLink` Inputs on the Automate page.
+ - If the controls immediately preceding the Automate Footer are not in a nest, use the following snippit to add a separator before the footer to visually seperate them:
 ```lua
 Separator1 = Input {
 	Type = "Separator",
