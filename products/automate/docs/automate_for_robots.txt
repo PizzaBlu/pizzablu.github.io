@@ -197,15 +197,19 @@ You may want to double check against the pdf manual to make sure you are using t
 
 > When creating `Macros` or `Groups` using Automate, consider using the following template to add Automate branding, versioning, and update buttons to the macro when appropriate.
 
-Update UI (should be placed at the top, these inputs are only visible when an update is available):
+Update UI:
  - PresetTool1_PresetUpdateText
  - PresetTool1_PresetUpdateButton
  - PresetTool1_PresetUpdateSeparator
+
+These should be placed at the top of the first page, these inputs are only visible when an update is available. If the first page is `Text` these controls should go on the `Text` page.
 
 Automate Footer - example: "Powered by Automate - 0.55.0" (should be placed at bottom, all of these settings should be present for correct formatting):
  - PresetTool1_PresetIcons
  - PresetTool1_PresetText
  - PresetTool1_PresetVersion
+
+These should be placed at the bottom of the fist page. If the first page is `Text` these controls should go on the `Text` page.
 
 Notes:
  - REQUIRED: [Full Macro Decoration Sample](https://pizzablufx.com/products/automate/docs/robot_samples/automate_macro_decoration.txt)
@@ -236,9 +240,11 @@ Separator1 = Input {
  - You may use other fonts that the user has installed.
  - If a property, like `FontSize` is modified with Automate or Autosync you can still adjust the `FontSize` slider. When the playhead is on the first frame you will edit the `Start` value, during the Hold Period you will edit the `Hold` Value.
  - Users may not know that properties modified with Automate are still adjustable so you might need to explain this when creating macros that rely on this.
+ - Make sure control pages make sense. Avoid putting only a few small controls on their own page.
 
 ## Sample Settings
  - [Basic Text+](https://pizzablufx.com/products/automate/docs/robot_samples/automate_text_plus.txt): In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
  - [Autosync](https://pizzablufx.com/products/automate/docs/robot_samples/automate_autosync.txt): In this sample an EllipseMask is animated in using Automate + Autosync. The Automate Node provides easy access to the timing/easing of the controls. The Autosync modifiers connect the level and center properties of the EllipseMask to the animation.
  - [Custom Spline](https://pizzablufx.com/products/automate/docs/robot_samples/automate_custom_spline.txt): This example shows an Automate Node with the Spline Editor UI enabled.
  - [Basic Macro](https://pizzablufx.com/products/automate/docs/robot_samples/automate_basic_macro.txt): This example shows a full Automate based Macro. The Autosync/Automate Start/End/Hold values do not need to be visable here because the FontSize property is exposed and the Automate values will be editable using that.
+ - [Macro Decoration](https://pizzablufx.com/products/automate/docs/robot_samples/automate_macro_decoration.txt)
