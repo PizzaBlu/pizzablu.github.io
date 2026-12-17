@@ -43,8 +43,15 @@
  - Automate Modifiers and Nodes display this with a "Playing After..." message in the timing section of the ui.
 
 ## Specification
-The following specifies the Fusion .setting specification for creating new Automate tools.
+ - Automate is a plugin for DaVinci Resolve's Fusion. As such, instances of Automate are stored in Fusion compositions.
+ - Fusion compositions can be serialized using the `.setting` file format. This is how both collections of nodes and macros are saved/loaded to files.
+ - Macros are a collection of nodes inside a `MacroOperator` or `GroupOperator` node. They may instance controls from their inner nodes onto the inspector of the `MacroOperator`/`GroupOperator`.
+ - Automate does not have it's own file format, it is serialized/deserialized using the Fusion `.setting` format using it's own set of properties.
+ - The Fusion `.setting` format is itself an extension of Lua. Additional context is added during the loading process before the .setting file is interpreted as Lua code to construct the nodes.
 
+The following section specifies the Fusion .setting specification for creating new Automate tools.
+
+### Input Map Reference for Automate Nodes:
  - [Automate Node Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_automate_node.txt)
  - [Automate Spline Modifier Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_automate_spline.txt)
  - [Automate Path Modifier Input Map](https://pizzablufx.com/products/automate/docs/robot_reference/reference_automate_path.txt)
