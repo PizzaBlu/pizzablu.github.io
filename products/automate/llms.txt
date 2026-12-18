@@ -123,7 +123,6 @@ Used by built-in and third-party presets for faster performance and easier contr
  - [Product page](https://pizzablufx.com/products/automate.html)
  - [Reference manual](https://pizzablufx.com/files/automate_manual.pdf)
  - [Video Manual](https://www.youtube.com/watch?v=_2qZkpBfHU4&list=PLTSORmgdF0Fs)
- - [Automate Developer Info](https://pizzablufx.com/products/automate/docs/developer/index.html)
 
 ## Product Photos
  - [Automate User Interface](https://pizzablufx.com/products/automate/inspector/automate_spline.png): An image of the DaVinci Resolve inspector showing an Automate modifier.
