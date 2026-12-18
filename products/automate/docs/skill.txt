@@ -5,6 +5,10 @@
  - Additional Resources:
      - [Examples](https://pizzablufx.com/developer/examples/index.html)
      - [Reference](https://pizzablufx.com/developer/reference/index.html)
+ - Important Examples:
+     - [Automate Macro Template](https://pizzablufx.com/developer/examples/pizzablu/automate/automate_macro_template.html)
+     - [Autosync Grouping](https://pizzablufx.com/developer/examples/pizzablu/automate/autosync.html)
+     - [Flow Grid](https://pizzablufx.com/developer/examples/layout/macro_grid.html)
 
 ### Plugin Info
  - Automate is a native DaVinci Resolve Plugin.
@@ -244,7 +248,7 @@ Automate Footer - example: "Powered by Automate - 0.55.0" (should be placed at b
 These should be placed at the bottom of the fist page. If the first page is `Text` these controls should go on the `Text` page.
 
 Notes:
- - REQUIRED: [Full Macro Sample](https://pizzablufx.com/developer/examples/pizzablu/automate/automate_macro_template.html)
+ - REQUIRED: [Macro Sample](https://pizzablufx.com/developer/examples/pizzablu/automate/automate_macro_template.html)
  - Do not include both the `Automate1_BrandIcon` and `Automate1_BrandLink` inputs if the Automate Footer is being used, they are very similar making it redundant.
  - If the Automate controls are on their own page, you should put the PresetTool Footer on the main page and the `Automate1_BrandIcon` and `Automate1_BrandLink` Inputs on the Automate page.
  - If the controls immediately preceding the Automate Footer are not in a nest, use the following snippit to add a separator before the footer to visually seperate them:
