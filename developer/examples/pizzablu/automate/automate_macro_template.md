@@ -1,6 +1,6 @@
 ---
 layout: documentation
-title: Autosync
+title: Macro Template
 description: A template Macro for Automate based tools
 ---
 

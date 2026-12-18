@@ -1,6 +1,6 @@
 ---
 layout: documentation
-title: Quadractic Arc
+title: Quadratic Arc
 description: Restting squish animation during Automated transition
 ---
 
