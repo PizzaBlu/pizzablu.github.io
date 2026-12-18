@@ -24,7 +24,7 @@ An online store that sells plugins for DaVinci Resolve & Fusion Studio by Blackm
 
 ## Other LLM docs
  - [Automate Product Info](https://pizzablufx.com/products/automate/docs/llms.txt)
- - [Automate Developer Info](https://pizzablufx.com/products/automate/docs/skill.txt)
+ - [Automate Developer Info](https://pizzablufx.com/products/automate/SKILL.md)
  - [Example Files Index](https://pizzablufx.com/develoepr/examples)
  - [Node Reference Index](https://pizzablufx.com/developer/reference)
 
