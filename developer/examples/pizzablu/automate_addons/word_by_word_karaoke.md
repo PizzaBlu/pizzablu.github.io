@@ -1,3 +1,11 @@
+---
+layout: documentation
+title: Karaoke
+hero-description: Word by Word Animation
+description: Word by Word Animation Example
+---
+
+```lua
 {
 	Tools = ordered() {
 		PizzaKaraoke = GroupOperator {
@@ -703,3 +711,4 @@
 	},
 	ActiveTool = "PizzaKaraoke"
 }
+```

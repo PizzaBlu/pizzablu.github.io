@@ -1,3 +1,10 @@
+---
+layout: documentation
+title: Sliding Circle
+description: Uses the Playhead Modifier to slide an EllipseMask in a direction forever
+---
+
+```lua
 {
 	Tools = ordered() {
 		Ellipse1 = EllipseMask {
@@ -41,3 +48,4 @@
 	},
 	ActiveTool = "Ellipse1"
 }
+```

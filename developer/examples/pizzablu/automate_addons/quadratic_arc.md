@@ -1,3 +1,12 @@
+---
+layout: documentation
+title: Quadractic Arc
+description: Restting squish animation during Automated transition
+---
+
+> In this example, the text squishes while it moves from point A to B. This is done by modifying the character height with the QuadraticArc Modifier.
+
+```lua
 {
 	Tools = ordered() {
 		Text1 = TextPlus {
@@ -212,3 +221,4 @@
 		}
 	}
 }
+```

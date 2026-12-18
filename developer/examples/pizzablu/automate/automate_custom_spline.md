@@ -1,3 +1,10 @@
+---
+layout: documentation
+title: Custom Spline
+description: Automate with a custom easing curve spline
+---
+
+```lua
 {
 	Tools = ordered() {
 		Automate1 = PizzaBlu.Automate.Source {
@@ -59,3 +66,4 @@
 		}
 	}
 }
+```

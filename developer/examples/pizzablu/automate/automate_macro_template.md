@@ -1,3 +1,12 @@
+---
+layout: documentation
+title: Autosync
+description: A template Macro for Automate based tools
+---
+
+> This example shows a full Automate based Macro. The Autosync/Automate Start/End/Hold values do not need to be visable here because the FontSize property is exposed and Automate's Start/Hold/End Inputs can be adjusted by changing the FontSize slider before/after the Automation.
+
+```lua
 {
 	Tools = ordered() {
 		AutomateSampleMacro = GroupOperator {
@@ -106,30 +115,30 @@
 					SourceOp = "PresetTool1",
 					Source = "PresetVersion",
 				},
-                Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction", Page = "Automate", },
-                Automate1_Time = InstanceInput { SourceOp = "Automate1", Source = "Time" },
-                Automate1_SyncSource = InstanceInput { SourceOp = "Automate1", Source = "SyncSource" },
-                Automate1_Units = InstanceInput { SourceOp = "Automate1", Source = "Units" },
-                Automate1_DurationFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesIn", Default = 60 },
-                Automate1_DurationFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesOut", Default = 60 },
-                Automate1_DurationSecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsIn", Default = 1 },
-                Automate1_DurationSecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsOut", Default = 1 },
-                Automate1_DelayFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesIn", Default = 0 },
-                Automate1_DelayFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesOut", Default = 0 },
-                Automate1_DelaySecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsIn", Default = 0 },
-                Automate1_DelaySecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsOut", Default = 0 },
-                ["Automate1_AutomationIn.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Nest" },
-                ["Automate1_AutomationIn.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Type" },
-                ["Automate1_AutomationIn.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseIn", Width = 0.5 },
-                ["Automate1_AutomationIn.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseOut", Width = 0.5 },
-                ["Automate1_AutomationIn.CustomIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.CustomIn" },
-                ["Automate1_AutomationOut.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Nest" },
-                ["Automate1_AutomationOut.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Type" },
-                ["Automate1_AutomationOut.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseIn", Width = 0.5 },
-                ["Automate1_AutomationOut.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseOut", Width = 0.5 },
-                ["Automate1_AutomationOut.CustomOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.CustomOut" },
-                Automate1_BrandIcon = InstanceInput { SourceOp = "Automate1", Source = "BrandIcon" },
-                Automate1_BrandLink = InstanceInput { SourceOp = "Automate1", Source = "BrandLink" },
+`				Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction", Page = "Automate", },
+				Automate1_Time = InstanceInput { SourceOp = "Automate1", Source = "Time" },
+				Automate1_SyncSource = InstanceInput { SourceOp = "Automate1", Source = "SyncSource" },
+				Automate1_Units = InstanceInput { SourceOp = "Automate1", Source = "Units" },
+				Automate1_DurationFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesIn", Default = 60 },
+				Automate1_DurationFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesOut", Default = 60 },
+				Automate1_DurationSecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsIn", Default = 1 },
+				Automate1_DurationSecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsOut", Default = 1 },
+				Automate1_DelayFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesIn", Default = 0 },
+				Automate1_DelayFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesOut", Default = 0 },
+				Automate1_DelaySecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsIn", Default = 0 },
+				Automate1_DelaySecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsOut", Default = 0 },
+				["Automate1_AutomationIn.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Nest" },
+				["Automate1_AutomationIn.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Type" },
+				["Automate1_AutomationIn.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseIn", Width = 0.5 },
+				["Automate1_AutomationIn.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseOut", Width = 0.5 },
+				["Automate1_AutomationIn.CustomIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.CustomIn" },
+				["Automate1_AutomationOut.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Nest" },
+				["Automate1_AutomationOut.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Type" },
+				["Automate1_AutomationOut.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseIn", Width = 0.5 },
+				["Automate1_AutomationOut.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseOut", Width = 0.5 },
+				["Automate1_AutomationOut.CustomOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.CustomOut" },
+				Automate1_BrandIcon = InstanceInput { SourceOp = "Automate1", Source = "BrandIcon" },
+				Automate1_BrandLink = InstanceInput { SourceOp = "Automate1", Source = "BrandLink" },`
 			},
 			Outputs = {
 				MainOutput1 = InstanceOutput {
@@ -344,3 +353,4 @@
 	},
 	ActiveTool = "AutomateSampleMacro"
 }
+```

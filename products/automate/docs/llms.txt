@@ -126,9 +126,14 @@ Used by built-in and third-party presets for faster performance and easier contr
  - [Automate User Interface](https://pizzablufx.com/products/automate/inspector/automate_spline.png): An image of the DaVinci Resolve inspector showing an Automate modifier.
  - [Autosync User Interface](https://pizzablufx.com/products/automate/inspector/autosync_spline.png): An image of the DaVinci Resolve inspector showing an Autosync modifier.
 
-## PizzaBluFX LInks
-- [Home](https://pizzablufx.com/)
-- [Frequently Asked Questions](https://pizzablufx.com/faq.html)
+## PizzaBluFX Links
+ - [Home](https://pizzablufx.com/)
+ - [Frequently Asked Questions](https://pizzablufx.com/faq.html)
+
+## LLMs Links
+ - [llms.txt](https://pizzablufx.com/llms.txt)
+ - [Example Files Index](https://pizzablufx.com/develoepr/examples)
+ - [Node Reference Index](https://pizzablufx.com/developer/reference)
 
 ## Important
  - Automate is only for sale with Creem.io. Automate is not available on Fourthwall or Ko-Fi.

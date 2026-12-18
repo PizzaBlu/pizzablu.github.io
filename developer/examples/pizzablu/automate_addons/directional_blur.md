@@ -1,3 +1,12 @@
+---
+layout: documentation
+title: Directional Blur
+description: Faster motion blur using descrite finite derivative
+---
+
+> The built-in motion blur checkbox can perform quite slowly, in situations with simple motion a higher-quality, faster motion blur can be created.
+
+```lua
 {
 	Tools = ordered() {
 		DirectionalBlur1 = DirectionalBlur {
@@ -52,3 +61,4 @@
 		}
 	}
 }
+```

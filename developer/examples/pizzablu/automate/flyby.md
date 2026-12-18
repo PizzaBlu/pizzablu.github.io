@@ -1,3 +1,10 @@
+---
+layout: documentation
+title: Autosync
+description: Sample Fly In/Out Animation Macro
+---
+
+```lua
 {
 	Tools = ordered() {
 		FlyBy = GroupOperator {
@@ -726,3 +733,4 @@
 	},
 	ActiveTool = "MacroTool1"
 }
+```

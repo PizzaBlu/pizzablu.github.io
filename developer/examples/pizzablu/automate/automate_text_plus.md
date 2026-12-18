@@ -1,9 +1,17 @@
+---
+layout: documentation
+title: Automate w/ Text+
+description: Basic Example of Automate usage with a Text+ Node
+---
+
+```lua
 {
 	Tools = ordered() {
 		Text1 = TextPlus {
 			CtrlWZoom = false,
 			Inputs = {
 				StyledText = Input { Value = "Hello World", },
+				UseFrameFormatSettings = Input { Value = 1 },
 				Size = Input {
 					SourceOp = "Automate1",
 					Source = "Value",
@@ -75,3 +83,4 @@
 	},
 	ActiveTool = "Text1"
 }
+```

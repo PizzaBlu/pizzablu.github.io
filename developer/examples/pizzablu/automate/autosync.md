@@ -1,3 +1,12 @@
+---
+layout: documentation
+title: Autosync
+description: An EllipseMask with multiple properties animated using Autosync grouping
+---
+
+> In this sample an EllipseMask is animated in using Automate + Autosync. The Automate Node provides easy access to the timing/easing of the controls. The Autosync modifiers connect the level and center properties of the EllipseMask to the animation.
+
+```lua
 {
 	Tools = ordered() {
 		Ellipse1 = EllipseMask {
@@ -187,3 +196,4 @@
 		}
 	}
 }
+```

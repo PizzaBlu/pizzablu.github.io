@@ -2,7 +2,9 @@
  - Automate is a DaVinci Resolve plugin for creating in/out animations tied to a Fusion compositions RenderStart/RenderEnd timing.
  - Automate is available as a Fusion Modifier for Number and Point inputs or a Fusion Node (with no values of its own).
  - For more general info on Automate, see [Automate's LLMs.txt](https://pizzablufx/products/automate/docs/llms.txt).
- - If you have trouble opening the links in this document try visiting the [Developer Index](https://pizzablufx.com/products/automate/docs/developer/index.html).
+ - Additional Resources:
+     - [Examples](https://pizzablufx.com/developer/examples/index.html)
+     - [Reference](https://pizzablufx.com/developer/reference/index.html)
 
 ### Plugin Info
  - Automate is a native DaVinci Resolve Plugin.
@@ -53,11 +55,11 @@
 The following section specifies the Fusion .setting specification for creating new Automate tools.
 
 ### Input Map Reference for Automate Nodes:
- - [Automate Node Input Map](https://pizzablufx.com/products/automate/docs/developer/reference/automate_node.txt)
- - [Automate Spline Modifier Input Map](https://pizzablufx.com/products/automate/docs/developer/reference/automate_spline.txt)
- - [Automate Path Modifier Input Map](https://pizzablufx.com/products/automate/docs/developer/reference/automate_path.txt)
- - [Autosync Spline Modifier Input Map](https://pizzablufx.com/products/automate/docs/developer/reference/autosync_spline.txt)
- - [Autosync Path Modifier Input Map](https://pizzablufx.com/products/automate/docs/developer/reference/autosync_path.txt)
+ - [Automate Node Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/automate_node.html)
+ - [Automate Spline Modifier Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/automate_spline.html)
+ - [Automate Path Modifier Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/automate_path.html)
+ - [Autosync Spline Modifier Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/autosync_spline.html)
+ - [Autosync Path Modifier Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/autosync_path.html)
 
 ### Timing/Easing User Inputs
  - MultiButtons DataType=`FuIDParam`
@@ -242,7 +244,7 @@ Automate Footer - example: "Powered by Automate - 0.55.0" (should be placed at b
 These should be placed at the bottom of the fist page. If the first page is `Text` these controls should go on the `Text` page.
 
 Notes:
- - REQUIRED: [Full Macro Decoration Sample](https://pizzablufx.com/products/automate/docs/developer/samples/automate_macro_decoration.txt)
+ - REQUIRED: [Full Macro Sample](https://pizzablufx.com/developer/examples/pizzablu/automate/automate_macro_template.html)
  - Do not include both the `Automate1_BrandIcon` and `Automate1_BrandLink` inputs if the Automate Footer is being used, they are very similar making it redundant.
  - If the Automate controls are on their own page, you should put the PresetTool Footer on the main page and the `Automate1_BrandIcon` and `Automate1_BrandLink` Inputs on the Automate page.
  - If the controls immediately preceding the Automate Footer are not in a nest, use the following snippit to add a separator before the footer to visually seperate them:
@@ -280,27 +282,12 @@ Separator1 = Input {
  - Be sure to review the available Extra Samples to see if any of them could improve the quality of the result.
  - To ensure correct file structure, ensure every {} table is followed by a `,` except for the top level table.
 
-## Basic Sample Settings (small files, <500 lines each)
- - [Basic Text+](https://pizzablufx.com/products/automate/docs/developer/samples/automate_text_plus.txt): In this example, the Text+ font size is Automated in using the Cubic easing preset over half a second.
- - [Autosync](https://pizzablufx.com/products/automate/docs/developer/samples/automate_autosync.txt): In this sample an EllipseMask is animated in using Automate + Autosync. The Automate Node provides easy access to the timing/easing of the controls. The Autosync modifiers connect the level and center properties of the EllipseMask to the animation.
- - [Custom Spline](https://pizzablufx.com/products/automate/docs/developer/samples/automate_custom_spline.txt): This example shows an Automate Node with the Spline Editor UI enabled.
- - [Basic Macro](https://pizzablufx.com/products/automate/docs/developer/samples/automate_basic_macro.txt): This example shows a full Automate based Macro. The Autosync/Automate Start/End/Hold values do not need to be visable here because the FontSize property is exposed and the Automate values will be editable using that.
- - [Macro Decoration](https://pizzablufx.com/products/automate/docs/developer/samples/automate_macro_decoration.txt)
- - [Flow Grid](https://pizzablufx.com/products/automate/docs/developer/samples/automate_flow_grid.txt): Nodes Named [a-c][1-6] are arranged in a normally-packed grid. Generally nodes should be layed out like this. A is the top row, C is the bottom row. 1 is the left column, 2 is the right column.
- - [GroupOperator Grid](https://pizzablufx.com/products/automate/docs/developer/samples/automate_group_grid.txt): Similar to flow_grid but inside a GroupOperator or MacroOperator.
- - [Tight Grid](https://pizzablufx.com/products/automate/docs/developer/samples/automate_tight_grid.txt): This is a staggered grid, nodes should never be packed tighter than this.
-
-## Advanced Sample Settings (larger files, 500+ lines)
- - [Word by Word Karaoke Animation](https://pizzablufx.com/products/automate/docs/developer/samples/addon_word_by_word_text.txt): Sample word-by-word karaoke-style write on effect using `PizzaBlu.Automate.WordAnimation`.
- - [Image Flyby Animation](https://pizzablufx.com/products/automate/docs/developer/samples/automate_flyby.txt): Sample Fly In/Out Animation with Image Input
-
 ## Extra Features:
 
 The following files document example use cases of extra features included in automate allowing developers to create better performing tools with better controls:
 
  - `PizzaBlu.Automate.WordAnimation` (Word By Word Animation):  Similar to the follower modifier, but word by word.
-     - [Word by Word Karaoke Animation](https://pizzablufx.com/products/automate/docs/developer/samples/addon_word_by_word_text.txt): Sample word-by-word karaoke-style write on effect using `PizzaBlu.Automate.WordAnimation`.
-     - [Complete Word Animation Input Map](https://pizzablufx.com/products/automate/docs/developer/samples/reference_word_animation.txt): This file is 2000+ lines and contains a list of every WordAnimation Input.
+     - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate_addons/word_animation.html)
      - Usage:
          - Only properties Modified with Automate, or otherwise keyframed, are enabled (SourceOp + Source).
          - Each property has 3 values:
@@ -323,17 +310,13 @@ The following files document example use cases of extra features included in aut
          - `ShowAll`: Set to 1 when publishing controls from multiple shading elements to a Macro.
 
  - `PizzaBlu.Automate.Blank` (Blank): An empty node used for `CustomControls`.
-
  - `PizzaBlu.Automate.Derivative` (Derivative): A descrite finite derivative of a `Number` Input.
- 
- - `PizzaBlu.Automate.VectorDerivative` (Direction): A descrite finite derivative of the XY position of a `Point` Input. Angle and Magnitude Outputs.
-    - [Directional Blur](https://pizzablufx.com/products/automate/docs/developer/samples/addon_directional_blur.txt): The built-in motion blur checkbox can perform quite slowly, in situations with simple motion a higher-quality, faster motion blur can be created.
- 
- - `PizzaBlu.Automate.QuadraticArc` (QuadraticArc): Transforms from a Number t[0-1] Input to an A->B->A arc where A and B are selected using Low and High Number Inputs.
-    - [Squish During Motion](https://pizzablufx.com/products/automate/docs/developer/samples/addon_quadratic_arc.txt): In this example, the text squishes while it moves from point A to B. This is done by modifying the character height with the QuadraticArc Modifier.
- 
+ - `PizzaBlu.Automate.VectorDerivative` (Direction): A descrite finite derivative of the XY position of a `Point` Input. Angle and Magnitude Outputs. 
+       - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate_addons/vector_derivative.html)
+ - `PizzaBlu.Automate.QuadraticArc` (QuadraticArc): Transforms from a Number t[0-1] Input to an A->B->A arc where A and B are selected using Low and High Number Inputs. 
+      - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate_addons/quadratic_arc.html)
  - `PizzaBlu.Automate.Time` (Playhead): Get info about the current frame number and convert between units of time.
-     - [Slide](https://pizzablufx.com/products/automate/docs/developer/samples/addon_slide.txt): An ellipse that slides forever using the current time in seconds. Using seconds is helpful because it will work correctly on any framerate.
+     - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate_addons/playhead.html)
      - Inputs:
      - `Source` (`FuIDParam`)
          - `Playhead` use the current frame being rendered

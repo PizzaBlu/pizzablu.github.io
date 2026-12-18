@@ -82,6 +82,11 @@ body {
     @include subtle;
 }
 
+.less-subtle {
+    color: $text-2;
+    font-weight: 200;
+}
+
 *,
 *::before,
 *::after {
