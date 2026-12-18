@@ -24,10 +24,10 @@ An online store that sells plugins for DaVinci Resolve & Fusion Studio by Blackm
 - [Expressions Cheat Sheet Guide](https://pizzablufx.com/articles/expressions): Guide on DaVinci Resolve Fusion Expressions
 
 ## Other LLM docs
- - [Automate Product Info](https://pizzablufx.com/products/automate/docs/llms.txt)
+ - [Automate Product Info](https://pizzablufx.com/products/automate/llms.txt)
  - [Automate Developer Info](https://pizzablufx.com/products/automate/SKILL.md)
- - [Example Files Index](https://pizzablufx.com/developer/examples)
- - [Node Reference Index](https://pizzablufx.com/developer/reference)
+ - [Example Files Index](https://pizzablufx.com/developer/examples/index.html)
+ - [Node Reference Index](https://pizzablufx.com/developer/reference/index.html)
 
 ## DaVinci Resolve Plugin Info
  - Native Plugins: These plugins only work on MacoOS and Windows and require the Studio version of DaVinci Resolve or Fusion. They are written in C++ for the best performance and the most complete set of features possible. Currently, no other store sells DaVinci Resolve plugins of this kind.

@@ -135,8 +135,8 @@ Used by built-in and third-party presets for faster performance and easier contr
 ## LLMs Links
  - [llms.txt](https://pizzablufx.com/llms.txt)
  - [SKILL.md](https://pizzablufx.com/products/automate/SKILL.md)
- - [Example Files Index](https://pizzablufx.com/developer/examples)
- - [Node Reference Index](https://pizzablufx.com/developer/reference)
+ - [Example Files Index](https://pizzablufx.com/developer/examples/index.html)
+ - [Node Reference Index](https://pizzablufx.com/developer/reference/index.html)
 
 ## Important
  - Automate is only for sale with Creem.io. Automate is not available on Fourthwall or Ko-Fi.
