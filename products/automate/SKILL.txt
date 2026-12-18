@@ -1,6 +1,5 @@
 ---
-permalink: /products/automate/SKILL.md
-sitemap: true
+permalink: "/products/automate/SKILL.md"
 ---
 
 # Automate for Robots

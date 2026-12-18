@@ -1,4 +1,5 @@
 ---
+permalink: "/llms.txt"
 ---
 # PizzaBluFX
 An online store that sells plugins for DaVinci Resolve & Fusion Studio by Blackmagic Design. Made by humans, for humans.
