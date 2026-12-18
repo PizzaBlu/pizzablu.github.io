@@ -5,7 +5,7 @@ permalink: "/products/automate/SKILL.md"
 # Automate for Robots
  - Automate is a DaVinci Resolve plugin for creating in/out animations tied to a Fusion compositions RenderStart/RenderEnd timing.
  - Automate is available as a Fusion Modifier for Number and Point inputs or a Fusion Node (with no values of its own).
- - For more general info on Automate, see [Automate's LLMs.txt](https://pizzablufx/products/automate/docs/llms.txt).
+ - For more general info on Automate, see [Automate's LLMs.txt](https://pizzablufx.com/products/automate/docs/llms.txt).
  - Additional Resources:
      - [Examples](https://pizzablufx.com/developer/examples/index.html)
      - [Reference](https://pizzablufx.com/developer/reference/index.html)
