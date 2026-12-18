@@ -115,7 +115,7 @@ description: A template Macro for Automate based tools
 					SourceOp = "PresetTool1",
 					Source = "PresetVersion",
 				},
-`				Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction", Page = "Automate", },
+				Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction", Page = "Automate", },
 				Automate1_Time = InstanceInput { SourceOp = "Automate1", Source = "Time" },
 				Automate1_SyncSource = InstanceInput { SourceOp = "Automate1", Source = "SyncSource" },
 				Automate1_Units = InstanceInput { SourceOp = "Automate1", Source = "Units" },
@@ -138,7 +138,7 @@ description: A template Macro for Automate based tools
 				["Automate1_AutomationOut.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseOut", Width = 0.5 },
 				["Automate1_AutomationOut.CustomOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.CustomOut" },
 				Automate1_BrandIcon = InstanceInput { SourceOp = "Automate1", Source = "BrandIcon" },
-				Automate1_BrandLink = InstanceInput { SourceOp = "Automate1", Source = "BrandLink" },`
+				Automate1_BrandLink = InstanceInput { SourceOp = "Automate1", Source = "BrandLink" },
 			},
 			Outputs = {
 				MainOutput1 = InstanceOutput {
@@ -340,11 +340,6 @@ description: A template Macro for Automate based tools
 					CtrlWZoom = false,
 				},
 				PresetTool1 = PizzaBlu.Automate.PresetTool {
-					PluginInfo = {
-						Version = "0.0.0",
-						Release = 0,
-						API = 0
-					},
 					CtrlWShown = false,
 					ViewInfo = OperatorInfo { Pos = { 440, -16.5 } },
 				}
