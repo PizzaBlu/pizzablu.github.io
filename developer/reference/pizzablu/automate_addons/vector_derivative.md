@@ -4,7 +4,7 @@ title: Direction
 hero-description: <code>PizzaBlu.Automate.VectorDerivative</code> <b>Reference</b>
 ---
 
-> A descrite finite derivative of the XY position of a `Point` Input. Angle and Magnitude Outputs.
+> A discrete finite derivative of the XY position of a `Point` Input. Angle and Magnitude Outputs.
 
 ## Inputs
 
