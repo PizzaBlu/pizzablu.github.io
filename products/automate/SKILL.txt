@@ -164,7 +164,7 @@ Automate1LookupOut = LUTBezier {
 
 ### Automate Timing Inputs:
  - `SyncSource` DataType=`Special`:
-	- Optional: Only connect if usin g chained sequences.
+	- Optional: Only connect if using chained sequences.
     - Usage: Connect to the `Sync` Output of an Automate Modifier or Node to create a chained sequence.
 
 ### Automate Outputs
