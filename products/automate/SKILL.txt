@@ -182,7 +182,7 @@ Automate1LookupOut = LUTBezier {
 
 ### Automate macros
 
-Use the following Inputs snippit sample when publishing Automates controls to a Macro.
+Use the following Inputs sample when publishing Automates controls to a Macro.
      - Many of Automates controls use special formatting and must be added/removed in groups to preserve the ui layout.
      - Avoid creating your own nests. Instead use the included nests to ensure proper formatting.
      - Grouping:
@@ -318,8 +318,8 @@ The following files document example use cases of extra features included in aut
          - `ShowAll`: Set to 1 when publishing controls from multiple shading elements to a Macro.
 
  - `PizzaBlu.Automate.Blank` (Blank): An empty node used for `CustomControls`.
- - `PizzaBlu.Automate.Derivative` (Derivative): A descrite finite derivative of a `Number` Input.
- - `PizzaBlu.Automate.VectorDerivative` (Direction): A descrite finite derivative of the XY position of a `Point` Input. Angle and Magnitude Outputs. 
+ - `PizzaBlu.Automate.Derivative` (Derivative): A discrete finite derivative of a `Number` Input.
+ - `PizzaBlu.Automate.VectorDerivative` (Direction): A discrete finite derivative of the XY position of a `Point` Input. Angle and Magnitude Outputs. 
        - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate_addons/vector_derivative.html)
  - `PizzaBlu.Automate.QuadraticArc` (QuadraticArc): Transforms from a Number t[0-1] Input to an A->B->A arc where A and B are selected using Low and High Number Inputs. 
       - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate_addons/quadratic_arc.html)
@@ -348,7 +348,7 @@ The following files document example use cases of extra features included in aut
      - `Clamp` (`Number` - checkbox): clamp to domain
          - `0`: disabled
          - `1`: enabled
-     - `Loop` (`Nubmer` - Checkbox)
+     - `Loop` (`Number` - Checkbox)
          - `0`: disabled
          - `1`: enabled
      - `Every` (`Number`)
