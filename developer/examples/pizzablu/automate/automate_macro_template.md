@@ -4,7 +4,7 @@ title: Macro Template
 description: A template Macro for Automate based tools
 ---
 
-> This example shows a full Automate based Macro. The Autosync/Automate Start/End/Hold values do not need to be visable here because the FontSize property is exposed and Automate's Start/Hold/End Inputs can be adjusted by changing the FontSize slider before/after the Automation.
+> This example shows a full Automate based Macro. The Autosync/Automate Start/End/Hold values do not need to be visable here because the FontSize property is exposed and Automate's Start/Hold/End Inputs can be adjusted by changing the FontSize slider before/after the Automation. [Simple Filter Example](https://pizzablufx.com/developer/examples/pizzablu/automate/automate_simple_filter.html) shows a alternate control layouts using the Hold and Blend sliders.
 
 ```lua
 {
