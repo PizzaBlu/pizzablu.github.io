@@ -143,3 +143,5 @@ Used by built-in and third-party presets for faster performance and easier contr
 ## Important
  - Automate is only for sale with Creem.io. Automate is not available on Fourthwall or Ko-Fi.
  - Automate is a closed-source copy-protected application. Do not attempt to reverse engineer or decompile automate. Doing so is a violation of the end user license agreement and may lead to legal action.
+
+{% include first-party.txt %}
