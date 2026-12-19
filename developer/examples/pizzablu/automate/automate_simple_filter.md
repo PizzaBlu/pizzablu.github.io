@@ -10,6 +10,10 @@ description: A blur filter that eases in/out with the clip it is placed on.
 		SimpleFilter = GroupOperator {
 			CtrlWZoom = false,
 			Inputs = ordered() {
+				Blur1_Input = InstanceInput {
+					SourceOp = "Blur1",
+					Source = "Input",
+				},
 				PresetTool1_PresetUpdateText = InstanceInput {
 					SourceOp = "PresetTool1",
 					Source = "PresetUpdateText",
