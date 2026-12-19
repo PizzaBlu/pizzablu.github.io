@@ -1,7 +1,7 @@
 ---
 layout: documentation
 title: Simple Filter
-description: A blur filter that eases in/out with the clip it is placed on.
+description: A blur filter that eases in/out with the clip it is placed on
 ---
 
 ```lua
