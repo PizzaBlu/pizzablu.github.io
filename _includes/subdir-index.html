@@ -1,10 +1,12 @@
-{% assign current_directory = page.path | split: '/' | pop | join: '/' | append: '/' %}
+{% assign excluded_path = include.path | default: page.path %}
+{% assign current_directory = excluded_path | split: '/' | pop | join: '/' | append: '/' %}
 {% assign all_files = site.pages | sort: 'path' %}
+
 <ul>
     {% for file in all_files %}
         {% if file.path contains current_directory %}
-            {% unless file.path == page.path %}
-                {% assign relative_path = file.path | remove_first: current_directory %}
+            {% unless file.path == excluded_path %}
+                {% assign relative_path = file.path | remove_first: current_directory | replace: '.md', '' | replace: '.html', '' %}
                 <li>
                     <a href="{{ file.url | relative_url }}">{{ relative_path }}</a>
                     {% if file.description %}

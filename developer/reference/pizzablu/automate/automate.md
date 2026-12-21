@@ -6,11 +6,29 @@ hero-description: Reference Documentation
 
 ## Index
 
-Input / Output reference for specific tools: 
+Specifications for specific tools: 
+
+#### Automate
 
 {% include subdir-index.html %}
 
-## Start/Hold/End
+#### Developer Tools
+
+{% include subdir-index.html path="developer/reference/pizzablu/automate_addons/index.html" %}
+
+## Registry IDs
+
+| RegID                      | DataType | Tool Type | Sync     |
+|----------------------------|----------|-----------|----------|
+| `PizzaBlu.Automate.Source` |          | Node      | Source   |
+| `PizzaBlu.Automate.Spline` | `Number` | Modifier  | Source   |
+| `PizzaBlu.Automate.Path`   | `Point`  | Modifier  | Source   |
+| `PizzaBlu.Autosync.Spline` | `Number` | Modifier  | Listener |
+| `PizzaBlu.Autosync.Path`   | `Point`  | Modifier  | Listener |
+
+## Inputs
+
+### Start/Hold/End
 
 Only available on Automate/Autosync Modifiers.
 
@@ -79,3 +97,77 @@ Automate1CustomOut = LUTBezier {
 	NameSet = true,
 }
 ```
+
+## Sync
+
+Some Automate/Autosync tools have a `SyncSource` Input and `Sync` Output used to communicate timing and easing data between tools.
+
+### Autosync
+
+| Input | Enables | Required | Description |
+|-------|----------|-------------|
+| `SyncSource` |  | Yes | Connect to the `Sync` Output of an Automate tool to match timing & easing with it |
+| `EasingSource` | `AutomationIn.Type`, `AutomationOut.Type`, `AutomationIn.EaseIn`, `AutomationIn.EaseOut`, `AutomationOut.EaseIn`, `AutomationOut.EaseOut`, `AutomationIn.CustomIn`, `AutomationOut.CustomOut`|  | Set to `1` to override the easing settings from `SyncSource` |
+
+### Automate
+
+| Input | Enables | Required | Description |
+|-------|----------|-------------|
+| `SyncSource` |  | No | Connect to the `Sync` Output of an Automate tool to play this animation after the end of the animation connected to `SyncSource` |
+
+## Outputs
+ - `Value`: The `Number` or `Point` animation value
+ - `Sync`: Connection used to drive Autosync and chained sequences
+
+## Macros
+
+### Input Grouping
+
+Some Inputs must be grouped in the correct order with other inputs to ensure the inspector layout is correct.
+
+| Nest | Inputs |
+|------|--------|
+| `Time` | `SyncSource`, `DurationFramesIn`, `DelayFramesIn`, `DurationSecondsIn`, `DelaySecondsIn`, `DurationFramesOut`, `DelayFramesOut`, `DurationSecondsOut`, `DelaySecondsOut` |
+| `AutomationIn.Nest` | `AutomationIn.EaseIn`, `AutomationIn.EaseOut`, `AutomationIn.CustomIn` |
+| `AutomationOut.Nest` | `AutomationOut.EaseIn`, `AutomationOut.EaseOut`, `AutomationOut.CustomOut` |
+|  | `BrandIcon`, `BrandLink` |
+
+
+### Input Instancing
+
+Macro Inputs snip for Automate
+
+```lua
+Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction" },
+
+Automate1_Time = InstanceInput { SourceOp = "Automate1", Source = "Time" },
+Automate1_SyncSource = InstanceInput { SourceOp = "Automate1", Source = "SyncSource" },
+Automate1_Units = InstanceInput { SourceOp = "Automate1", Source = "Units" },
+Automate1_DurationFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesIn", Default = 60 },
+Automate1_DurationFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesOut", Default = 60 },
+Automate1_DurationSecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsIn", Default = 1 },
+Automate1_DurationSecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsOut", Default = 1 },
+Automate1_DelayFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesIn", Default = 0 },
+Automate1_DelayFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesOut", Default = 0 },
+Automate1_DelaySecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsIn", Default = 0 },
+Automate1_DelaySecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsOut", Default = 0 },
+
+["Automate1_AutomationIn.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Nest" },
+["Automate1_AutomationIn.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Type" },
+["Automate1_AutomationIn.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseIn", Width = 0.5 },
+["Automate1_AutomationIn.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseOut", Width = 0.5 },
+["Automate1_AutomationIn.CustomIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.CustomIn" },
+
+["Automate1_AutomationOut.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Nest" },
+["Automate1_AutomationOut.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Type" },
+["Automate1_AutomationOut.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseIn", Width = 0.5 },
+["Automate1_AutomationOut.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseOut", Width = 0.5 },
+["Automate1_AutomationOut.CustomOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.CustomOut" },
+
+Automate1_BrandIcon = InstanceInput { SourceOp = "Automate1", Source = "BrandIcon" },
+Automate1_BrandLink = InstanceInput { SourceOp = "Automate1", Source = "BrandLink" },
+```
+
+## Examples
+
+{% include subdir-index.html path="developer/examples/index.html" %}
