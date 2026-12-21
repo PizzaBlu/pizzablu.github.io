@@ -7,7 +7,7 @@ permalink: "/products/automate/SKILL.md"
  - Automate is available as a Fusion Modifier for Number and Point inputs or a Fusion Node (with no values of its own).
  - For more general info on Automate, see [Automate's LLMs.txt](https://pizzablufx.com/products/automate/docs/llms.txt).
  - Additional Resources:
-     - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate/automate.html)
+     - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate)
      - [Examples](https://pizzablufx.com/developer/examples/index.html): Common usecase examples
      - [Reference](https://pizzablufx.com/developer/reference/index.html): Input/Output Reference and RegIDs for many tools
  - Important Examples:

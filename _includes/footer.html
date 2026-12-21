@@ -15,6 +15,9 @@
             <a href="{{ site.links.eula }}" class="subtle-link">eula</a> -
             <a href="{{ site.links.privacy }}" class="subtle-link">privacy</a> -
             <a href="/llms.txt" class="subtle-link">llms</a> -
+            {% if page.developer %}
+                <a href="{{page.developer}}" class="subtle-link">developer</a> -
+            {% endif %}
             <a href="/thanks" class="subtle-link">thanks</a>
         </p>
     </div>
