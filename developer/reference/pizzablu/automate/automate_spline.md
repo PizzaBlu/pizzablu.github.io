@@ -1,6 +1,6 @@
 ---
 layout: documentation
-title: Automate
+title: Automate Spline
 hero-description: <code>PizzaBlu.Automate.Spline</code> <b>Reference</b>
 description: Automate Number Modifier - Reference Documentation
 ---

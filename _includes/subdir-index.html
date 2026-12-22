@@ -8,9 +8,17 @@
             {% unless file.path == excluded_path %}
                 {% assign relative_path = file.path | remove_first: current_directory | replace: '.md', '' | replace: '.html', '' %}
                 <li>
-                    <a href="{{ file.url | relative_url }}">{{ relative_path }}</a>
+                    <a href="{{ file.url | relative_url }}">
+                        {% if page.file-names %}
+                            {{ relative_path }}
+                        {% else %}
+                            {{ file.title | default: relative_path }}
+                        {% endif %}
+                    </a>
                     {% if file.description %}
-                        <span class="less-subtle"> - {{ file.description }}</span>
+                        {% if include.descriptions or page.index-descriptions %}
+                            <span class="less-subtle"> - {{ file.description }}</span>
+                        {% endif %}
                     {% endif %}
                 </li>
             {% endunless %}

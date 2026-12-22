@@ -1,6 +1,6 @@
 ---
 layout: documentation
-title: Autosync
+title: Autosync Path
 hero-description: <code>PizzaBlu.Autosync.Path</code> <b>Reference</b>
 description: Autosync Point Modifier - Reference Documentation
 ---

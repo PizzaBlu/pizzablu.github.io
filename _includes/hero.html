@@ -18,6 +18,16 @@
 }
 {% endif %}
 
+{% if page.hero-small or include.hero-small %}
+.hero-front h1 {
+    font-size: clamp(48pt, 5vw, 256pt);
+    line-height: 1em;
+}
+.hero-front h2 {
+    font-size: clamp(12pt, 0.9vw, 32pt);
+}
+{% endif %}
+
 </style>
 
 <header>

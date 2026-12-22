@@ -2,7 +2,7 @@
 layout: documentation
 title: Polygon Node
 hero-description: Cheat Sheet for Polylines, the Polygon Node and the Path Modifier
-description: Tips & Tricks for the Polygon Node and Path Modifier in DaVinci Resolve Fusion
+description: Cheat Sheet for Polylines, the Polygon Node and the Path Modifier
 hero-tall: true
 ---
 

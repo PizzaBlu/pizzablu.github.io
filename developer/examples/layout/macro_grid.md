@@ -1,7 +1,7 @@
 ---
 layout: documentation
-title: Flow Grid
-description: Coordinates of Nodes on the flow forming a normal grid inside Macros
+title: Macro Grid
+description: Coordinates of Nodes forming a normal grid insid a Macro
 ---
 
 ```lua

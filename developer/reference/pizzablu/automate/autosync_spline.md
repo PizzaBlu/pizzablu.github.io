@@ -1,6 +1,6 @@
 ---
 layout: documentation
-title: Autosync
+title: Autosync Spline
 hero-description: <code>PizzaBlu.Autosync.Spline</code> <b>Reference</b>
 description: Autosync Number Modifier - Reference Documentation
 ---

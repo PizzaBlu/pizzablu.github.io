@@ -1,6 +1,6 @@
 ---
 layout: documentation
-title: Flow Grid
+title: Tight Grid
 description: Coordinates of Nodes on the flow forming a tightly packed grid
 ---
 

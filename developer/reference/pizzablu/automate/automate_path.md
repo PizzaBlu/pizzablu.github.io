@@ -1,6 +1,6 @@
 ---
 layout: documentation
-title: Automate
+title: Automate Path
 hero-description: <code>PizzaBlu.Automate.Path</code> <b>Reference</b>
 description: Automate Point Modifier - Reference Documentation
 ---

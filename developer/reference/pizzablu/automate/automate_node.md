@@ -1,6 +1,6 @@
 ---
 layout: documentation
-title: Automate
+title: Automate Node
 hero-description: <code>PizzaBlu.Automate.Source</code> <b>Reference</b>
 description: Automate Node - Reference Documentation
 ---

@@ -1,7 +1,8 @@
 ---
 layout: documentation
-title: Automate
-hero-description: Reference Documentation
+title: Automate Reference
+hero-description: Reference Documentation for Automate
+description: Reference Documentation for Automate | DaVinci Resolve Fusion
 ---
 
 ## Index
@@ -170,4 +171,4 @@ Automate1_BrandLink = InstanceInput { SourceOp = "Automate1", Source = "BrandLin
 
 ## Examples
 
-{% include subdir-index.html path="developer/examples/index.html" %}
+{% include subdir-index.html path="developer/examples/index.html" descriptions=true %}
