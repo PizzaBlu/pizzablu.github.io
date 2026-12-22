@@ -7,8 +7,9 @@ permalink: "/products/automate/SKILL.md"
  - Automate is available as a Fusion Modifier for Number and Point inputs or a Fusion Node (with no values of its own).
  - For more general info on Automate, see [Automate's LLMs.txt](https://pizzablufx.com/products/automate/docs/llms.txt).
  - Additional Resources:
-     - [Examples](https://pizzablufx.com/developer/examples/index.html)
-     - [Reference](https://pizzablufx.com/developer/reference/index.html)
+     - [Reference](https://pizzablufx.com/developer/reference/pizzablu/automate)
+     - [Examples](https://pizzablufx.com/developer/examples/index.html): Common usecase examples
+     - [Reference](https://pizzablufx.com/developer/reference/index.html): Input/Output Reference and RegIDs for many tools
  - Important Examples:
      - [Automate Macro Template](https://pizzablufx.com/developer/examples/pizzablu/automate/automate_macro_template.html)
      - [Autosync Grouping](https://pizzablufx.com/developer/examples/pizzablu/automate/autosync.html)
@@ -29,6 +30,13 @@ permalink: "/products/automate/SKILL.md"
  - Autosync is a Modifier with its own Value settings, but without its own timing/easing settings.
  - Autosync is connected to an Automate Node or Modifier to borrow the timing/easing information from.
 
+## Nodes vs Modifiers
+ - Fusion has two types of tools: Nodes and Modifiers.
+ - Nodes appear visually in the "Flow" graph
+ - Modifiers appear visually in the settings inspector under the "Modifiers" tab.
+ - Only Node type tools have the "ViewInfo" section in a Fusion .settings configuration; Modifiers do not have this field.
+ - Creating Modifiers with a "ViewInfo" section can corrupt introduce undefined behavior.
+
 ## Automate Node vs Modifier
  - The only difference between the Automate Modifier and Node is that the Node lacks it's own set of Number/Point inputs and outputs.
  - The Automate node only has timing/easing controls. It's purpose is to seperate timing/easing from the actual values of the animation.
@@ -37,7 +45,6 @@ permalink: "/products/automate/SKILL.md"
  - Always use the Automate Node when the timing/easing controls are at the forefront of the user customization.
  - Use the Automate Modifier when a single property must be animated but is not very important and will not need to be edited frequently.
  - Only the Automate tool is available as a Node, Autosync must be a Modifier.
- - Only Node type tools have the "ViewInfo" section; Modifiers do not have this field.
 
 ## Frames vs Seconds
  - Duration & Delay settings can be set in either Seconds or Frames.
@@ -59,203 +66,39 @@ permalink: "/products/automate/SKILL.md"
  - Macros are a collection of nodes inside a `MacroOperator` or `GroupOperator` node. They may instance controls from their inner nodes onto the inspector of the `MacroOperator`/`GroupOperator`.
  - Automate does not have it's own file format, it is serialized/deserialized using the Fusion `.setting` format using it's own set of properties.
  - The Fusion `.setting` format is itself an extension of Lua. Additional context is added during the loading process before the .setting file is interpreted as Lua code to construct the nodes.
-
-The following section specifies the Fusion .setting specification for creating new Automate tools.
-
-### Input Map Reference for Automate Nodes:
- - [Automate Node Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/automate_node.html)
- - [Automate Spline Modifier Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/automate_spline.html)
- - [Automate Path Modifier Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/automate_path.html)
- - [Autosync Spline Modifier Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/autosync_spline.html)
- - [Autosync Path Modifier Input Map](https://pizzablufx.com/developer/reference/pizzablu/automate/autosync_path.html)
-
-### Timing/Easing User Inputs
- - MultiButtons DataType=`FuIDParam`
-     - `Direction`
-         - Type: `FuIDParam`
-         - Options:
-             - `In`: Animates from `Start` to `Hold` after `RenderStart`
-             - `Out` Animates from `Hold` to `End` before `RenderEnd`
-             - `Both`: Animates from `Start` to `Hold` to `End`
-
-     - `Units`
-         - Type: `FuIDParam`
-         - Usage: Selects which units are in use for Duration & Delay
-         - Options:
-             - `Frames`
-             - `Seconds`
-
- - Dropdowns DataType=`FuIDParam`
-     - `AutomationIn.Type`, `AutomationOut.Type`
-         - Usage: Selects which easing settings are in use for the In animation.
-         - Options:
-             - `Linear`: Hide all settings
-             - `Easing`: Show `EaseIn` and `EaseOut` settings
-             - `Custom`: Show `CustomIn` and `CustomOut` settings
-
-     - `AutomationIn.EaseIn`, `AutomationIn.EaseOut`, `AutomationOut.EaseIn`, `AutomationOut.EaseOut`
-         - Usage: Selects the type of easing to applied to either the first or second half of the easing curve.
-	    	- Optional: Only set when in use.
-         - Options:
-             - `None`: Ignores this half. Example: In: `None`, Out: `Cubic` applies a standard `cubic-out` curve.
-             - `Linear`
-             - `Sine`
-             - `Quad`
-             - `Cubic`
-             - `Quart`
-             - `Quint`
-             - `Expo`
-             - `Circ`
-             - `Back`
-             - `Elastic`
-             - `Bounce`
-
- - Sliders DataType=`Number`
-     - `DurationFramesIn`, `DurationFramesOut`
-         - Usage: Selects the duration of the In or Out transition in frames
-     - `DurationSecondsIn`, `DurationSecondsOut`
-         - Usage: Selects the duration of the In or Out transition in seconds
-     - `DelayFramesIn`, `DelayFramesOut`
-         - Usage: Selects the delay of the In and Out transitions in frames. A positive `DelayFramesOut` of 5 frames indicates the transition should end 5 frames before RenderEnd.
-     - `DelaySecondsIn`, `DelaySecondsOut`
-         - Usage: Selects the delay of the In and Out transitions in seconds. A positive `DelaySecondsOut` of 1 second indicates the transition should end 1 second before RenderEnd.
-
- - Splines DataType=`Special`
-     - `AutomationIn.CustomIn`, `AutomationIn.CustomOut`
-     - `AutomationOut.CustomIn`, `AutomationOut.CustomOut`
-     - These should be connected to the `Value` Output of a `LUTBezier` Modifier containing the spline data.
-     - REQUIRED: If these Inputs are not connected to a `LUTBezier` the render will fail.
-
-### Sample LUTBezier
-
-> Naming convention: <ToolName>Custom[In|Out]
-
-```lua
-Automate1LookupOut = LUTBezier {
-	KeyColorSplines = {
-		[0] = {
-			[0] = { 0, RH = { 0.333333333333333, 0.333333333333333 }, Flags = { Linear = true } },
-			[1] = { 1, LH = { 0.666666666666667, 0.666666666666667 }, Flags = { Linear = true } }
-		}
-	},
-	SplineColor = { Red = 0, Green = 0, Blue = 0 },
-	CtrlWZoom = false,
-	NameSet = true,
-}
-```
-
-### Value User Inputs (only present on Automate/Autosync Modifiers)
-
-> The DataType of these inputs depends on the variant of the modifier they are on. Point variants will have Point inputs, Number varaints will have number inputs. The User Control type (InputControl) selected for the ui depends on the tool the modifier is connected to.
-
- - `Start`: Starting value for transition in.
- - `Hold`: Ending value for transition in. Starting value for transition out.
- - `End`: Ending value for transition out.
-
-### Autosync Timing Inputs
- - `SyncSource` DataType=`Special`:
-	- REQUIRED: If Autosync is not connected to an Automate Node or Modifier the render will fail.
-    - Usage: Connect to the `Sync` Output of an Automate Modifier or Node
- - `EasingSource` DataType=`Number`:
-	- Optional: Defaults to 0
-    - Options:
-        - `0`: Use the easing controls from the connected Automate
-        - `1`: Enable this nodes own set of easing related controls: `AutomationIn.Type`, `AutomationOut.Type`, `AutomationIn.EaseIn`, `AutomationIn.EaseOut`, `AutomationOut.EaseIn`, `AutomationOut.EaseOut`, `AutomationIn.CustomIn`, `AutomationIn.CustomOut`
-
-### Automate Timing Inputs:
- - `SyncSource` DataType=`Special`:
-	- Optional: Only connect if using chained sequences.
-    - Usage: Connect to the `Sync` Output of an Automate Modifier or Node to create a chained sequence.
-
-### Automate Outputs
- - `Value`: The `Number` or `Point` animation value
- - `Sync`: The `Special` connection used to drive Autosync and chained sequences.
-
-### Registry IDs
- - `PizzaBlu.Automate.Source`: Automate Node (no DataType)
- - `PizzaBlu.Automate.Spline`: Automate Number Modifier
- - `PizzaBlu.Automate.Path`: Automate Point Modifier
- - `PizzaBlu.Autosync.Spline`: Autosync Number Modifier
- - `PizzaBlu.Autosync.Path`: Autosync Point Modifier
-
-## Macros
-
-### Automate macros
-
-Use the following Inputs sample when publishing Automates controls to a Macro.
-     - Many of Automates controls use special formatting and must be added/removed in groups to preserve the ui layout.
-     - Avoid creating your own nests. Instead use the included nests to ensure proper formatting.
-     - Grouping:
-         - Time: `Automate1_Time` (nest), `Automate1_SyncSource`,
-             - `Automate1_Units`
-             - `Automate1_DurationFramesIn`, `Automate1_DurationFramesOut`, `Automate1_DurationSecondsIn`, `Automate1_DurationSecondsOut`
-             - `Automate1_DelayFramesIn`, `Automate1_DelayFramesOut`, `Automate1_DelaySecondsIn`, `Automate1_DelaySecondsOut`
-         - Ease In: `"Automate1_AutomationIn.Nest"` (nest)
-             - `"Automate1_AutomationIn.Type"`
-             - `"Automate1_AutomationIn.EaseIn"`, "Automate1_AutomationIn.EaseOut"
-             - `"Automate1_AutomationIn.CustomIn"`
-         - Ease Out: `"Automate1_AutomationOut.Nest"` (nest)
-            - `"Automate1_AutomationOut.Type"`
-            - `"Automate1_AutomationOut.EaseIn"`, "Automate1_AutomationOut.EaseOut"
-            - `"Automate1_AutomationOut.CustomIn"`
-         - `Automate1_BrandIcon`, `Automate1_BrandLink`
-
-```lua (.setting)
-	Automate1_Direction = InstanceInput { SourceOp = "Automate1", Source = "Direction" },
-
-	Automate1_Time = InstanceInput { SourceOp = "Automate1", Source = "Time" },
-	Automate1_SyncSource = InstanceInput { SourceOp = "Automate1", Source = "SyncSource" },
-	Automate1_Units = InstanceInput { SourceOp = "Automate1", Source = "Units" },
-	Automate1_DurationFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesIn", Default = 60 },
-	Automate1_DurationFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DurationFramesOut", Default = 60 },
-	Automate1_DurationSecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsIn", Default = 1 },
-	Automate1_DurationSecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DurationSecondsOut", Default = 1 },
-	Automate1_DelayFramesIn = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesIn", Default = 0 },
-	Automate1_DelayFramesOut = InstanceInput { SourceOp = "Automate1", Source = "DelayFramesOut", Default = 0 },
-	Automate1_DelaySecondsIn = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsIn", Default = 0 },
-	Automate1_DelaySecondsOut = InstanceInput { SourceOp = "Automate1", Source = "DelaySecondsOut", Default = 0 },
-
-	["Automate1_AutomationIn.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Nest" },
-	["Automate1_AutomationIn.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.Type" },
-	["Automate1_AutomationIn.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseIn", Width = 0.5 },
-	["Automate1_AutomationIn.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.EaseOut", Width = 0.5 },
-	["Automate1_AutomationIn.CustomIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationIn.CustomIn" },
-
-	["Automate1_AutomationOut.Nest"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Nest" },
-	["Automate1_AutomationOut.Type"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.Type" },
-	["Automate1_AutomationOut.EaseIn"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseIn", Width = 0.5 },
-	["Automate1_AutomationOut.EaseOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.EaseOut", Width = 0.5 },
-	["Automate1_AutomationOut.CustomOut"] = InstanceInput { SourceOp = "Automate1", Source = "AutomationOut.CustomOut" },
-
-	Automate1_BrandIcon = InstanceInput { SourceOp = "Automate1", Source = "BrandIcon" },
-	Automate1_BrandLink = InstanceInput { SourceOp = "Automate1", Source = "BrandLink" },
-```
-
-You may want to double check against the pdf manual to make sure you are using the latest snippits.
+ - Reference documents describe the Fusion .settings specification for creating new Automate tools.
 
 ### Macro Decoration
 
 > When creating `Macros` or `Groups` using Automate, consider using the following template to add Automate branding, versioning, and update buttons to the macro when appropriate.
 
 Update UI:
- - PresetTool1_PresetUpdateText
- - PresetTool1_PresetUpdateButton
- - PresetTool1_PresetUpdateSeparator
 
 These should be placed at the top of the first page, these inputs are only visible when an update is available. If the first page is `Text` these controls should go on the `Text` page.
 
-Automate Footer - example: "Powered by Automate - 0.55.0" (should be placed at bottom, all of these settings should be present for correct formatting):
+ - PresetTool1_PresetUpdateText
+ - PresetTool1_PresetUpdateButton
+ - PresetTool1_PresetUpdateSeparator (only use this when the first setting is not a nest)
+
+
+Automate Footer:
+
+Example: "Powered by Automate - 0.55.0"
+
+These should be placed at the bottom of the fist page. If the first page is `Text` these controls should go on the `Text` page.
+All of these settings should be present for correct formatting.
+
  - PresetTool1_PresetIcons
  - PresetTool1_PresetText
  - PresetTool1_PresetVersion
 
-These should be placed at the bottom of the fist page. If the first page is `Text` these controls should go on the `Text` page.
 
 Notes:
- - REQUIRED: [Macro Sample](https://pizzablufx.com/developer/examples/pizzablu/automate/automate_macro_template.html)
+ - [Macro Sample](https://pizzablufx.com/developer/examples/pizzablu/automate/automate_macro_template.html): Use this template when creating GroupOperators or MacroOperators
  - Do not include both the `Automate1_BrandIcon` and `Automate1_BrandLink` inputs if the Automate Footer is being used, they are very similar making it redundant.
  - If the Automate controls are on their own page, you should put the PresetTool Footer on the main page and the `Automate1_BrandIcon` and `Automate1_BrandLink` Inputs on the Automate page.
  - If the controls immediately preceding the Automate Footer are not in a nest, use the following snippit to add a separator before the footer to visually seperate them:
+
 ```lua
 Separator1 = Input {
 	Type = "Separator",

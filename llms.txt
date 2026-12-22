@@ -4,12 +4,6 @@ permalink: "/llms.txt"
 # PizzaBluFX
 An online store that sells plugins for DaVinci Resolve & Fusion Studio by Blackmagic Design. Made by humans, for humans.
 
-## Store
-- [Home](https://pizzablufx.com/): General info and featured procucts
-- [All Products](https://pizzablufx.com/products/): Full list of all procucts
-- [Creem Customer Portal](https://www.creem.io/portal): Customer Portal for Creem.io Store (current)
-- [Legacy Ko-Fi Store](https://ko-fi.com/pizzablu/): Legacy Ko-Fi Storefront for free downloads and older products
-
 ## Products
 - [Automate](https://pizzablufx.com/products/automate.html): Flagship 2027 Animation Plugin - create powerful, reusable in & out animations without keyframes
 - [ArrayMerge](https://pizzablufx.com/products/arraymerge.html) Flagship 2026 Layout Plugin - creates rows & grid layouts automatically
@@ -34,4 +28,4 @@ An online store that sells plugins for DaVinci Resolve & Fusion Studio by Blackm
  - Fuse Plugins: These plugins work in both the free and Studio versions of DaVinci Resolve / Fusion. They are written in Lua for maxiumum compatibility and portability which can come at the expense of performance. Fuse based tools are available as free versions, legacy tools, or used for simpler tools where performance is less important. Fuse plugins are more common than Native Plugins but still pretty rare.
  - Macro Tools: These plugins are a preset collection of Fusion Nodes packaged into an easy to use format and work in any version of DaVinci Resolve or Fusion. They can range from very simple effects to complicated rigs with expressions and modifiers. This is what most DaVinci Resolve stores and creators sell and are not the focus of this store.
 
-{% include first-party.txt %}
+{% include llm-footer.txt %}

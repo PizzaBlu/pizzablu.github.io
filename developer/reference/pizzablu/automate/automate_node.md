@@ -2,6 +2,7 @@
 layout: documentation
 title: Automate
 hero-description: <code>PizzaBlu.Automate.Source</code> <b>Reference</b>
+description: Automate Node - Reference Documentation
 ---
 
 ## Inputs
@@ -22,13 +23,13 @@ hero-description: <code>PizzaBlu.Automate.Source</code> <b>Reference</b>
 | `DelaySecondsOut` | `Number` | `SliderControl` | `0` |  |
 | `AutomationIn.Nest` | `Number` | `NestControl` |  |  |
 | `AutomationIn.Type` | `FuID` | `ComboIDControl` |  | `Linear`, `Easing`, `Custom` |
-| `AutomationIn.EaseIn` | `FuID` | `ComboIDControl` |  | [Easing Options](#easing-curves) |
-| `AutomationIn.EaseOut` | `FuID` | `ComboIDControl` |  | [Easing Options](#easing-curves) |
+| `AutomationIn.EaseIn` | `FuID` | `ComboIDControl` |  | [Easing Options](./automate.html#easing-curves) |
+| `AutomationIn.EaseOut` | `FuID` | `ComboIDControl` |  | [Easing Options](./automate.html#easing-curves) |
 | `AutomationIn.CustomIn` | `LookUpTable` | `n/a` |  |  |
 | `AutomationOut.Nest` | `Number` | `NestControl` |  |  |
 | `AutomationOut.Type` | `FuID` | `ComboIDControl` |  | `Linear`, `Easing`, `Custom` |
-| `AutomationOut.EaseIn` | `FuID` | `ComboIDControl` |  | [Easing Options](#easing-curves) |
-| `AutomationOut.EaseOut` | `FuID` | `ComboIDControl` |  | [Easing Options](#easing-curves) |
+| `AutomationOut.EaseIn` | `FuID` | `ComboIDControl` |  | [Easing Options](./automate.html#easing-curves) |
+| `AutomationOut.EaseOut` | `FuID` | `ComboIDControl` |  | [Easing Options](./automate.html#easing-curves) |
 | `AutomationOut.CustomOut` | `LookUpTable` | `n/a` |  |  |
 
 ## Outputs
@@ -36,18 +37,3 @@ hero-description: <code>PizzaBlu.Automate.Source</code> <b>Reference</b>
 | ID | DataType |
 |---|---|
 | `Sync` | `n/a` |
-
-
-## Easing Curves
-- `None`
-- `Linear`
-- `Sine`
-- `Quad`
-- `Cubic`
-- `Quart`
-- `Quint`
-- `Expo`
-- `Circ`
-- `Back`
-- `Elastic`
-- `Bounce`
