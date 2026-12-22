@@ -6,6 +6,8 @@ table, th, td {
 table {
     border-collapse: collapse;
     width: 100%;
+    --col-1: 180px;
+    --col-2: 64px;
 }
 
 td, th {
@@ -16,7 +18,7 @@ td, th {
 }
 
 td:nth-child(1), th:nth-child(1) { 
-    width: 180px;
+    width: var(--col-1);
     user-select: all;
 }
 
@@ -29,7 +31,7 @@ td:nth-child(1) {
 }
 
 td:nth-child(2), th:nth-child(2) { 
-    width: 64px;
+    width: var(--col-2);
     text-align: center;
     user-select: all;
 }
